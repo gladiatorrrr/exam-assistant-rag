@@ -1,0 +1,58 @@
+{
+  "os_2022_may_Q4a_i": {
+    "add_like": "os_2022_may_Q4a",
+    "q_no": "Q4a",
+    "text": "Draw and Explain five state process model.",
+    "module": "M2 Process and Process Scheduling",
+    "topic": "Process States",
+    "subtopic": "five state process model",
+    "type": "theory",
+    "marks": 5
+  },
+  "os_2022_may_Q4a_ii": {
+    "add_like": "os_2022_may_Q4a",
+    "q_no": "Q4a",
+    "text": "Explain with the help of a diagram how the system call will be generated?",
+    "module": "M1 Operating System Overview",
+    "topic": "System Calls",
+    "subtopic": "system call generation",
+    "type": "theory",
+    "marks": 5
+  },
+  "os_2022_may_Q4a_iii": {
+    "add_like": "os_2022_may_Q4a",
+    "q_no": "Q4a",
+    "text": "Explain the effect of page size on performance.",
+    "module": "M4 Memory Management",
+    "topic": "Paging",
+    "subtopic": "effect of page size",
+    "type": "theory",
+    "marks": 5
+  },
+  "os_2022_may_Q4b_i": {
+    "add_like": "os_2022_may_Q4a",
+    "q_no": "Q4b",
+    "text": "Describe Disk Scheduling algorithms with example",
+    "module": "M6 I/O Management",
+    "topic": "Disk Scheduling (FCFS, SSTF, SCAN, C-SCAN, LOOK)",
+    "subtopic": "disk scheduling algorithms",
+    "type": "theory",
+    "marks": 10
+  },
+  "os_2022_may_Q4b_ii": {
+    "add_like": "os_2022_may_Q4a",
+    "q_no": "Q4b",
+    "text": "Explain File Allocation methods in detail.",
+    "module": "M5 File Management",
+    "topic": "File Allocation Methods",
+    "subtopic": "file allocation methods",
+    "type": "theory",
+    "marks": 10
+  },
+  "os_2022_may_Q4a": {
+    "delete": true
+  },
+  "os_2022_may_Q4b": {
+    "delete": true
+  }
+}

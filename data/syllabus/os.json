@@ -1,0 +1,32 @@
+{
+  "subject": "os",
+  "course": "CSC404 Operating System (Rev-2019 C-scheme, Sem 4) - DRAFT, verify against official syllabus",
+  "modules": {
+    "M1 Operating System Overview": [
+      "OS Objectives and Functions", "Types of Operating Systems", "OS Structures (Monolithic, Layered, Microkernel)",
+      "System Calls", "Linux Kernel and Shell"
+    ],
+    "M2 Process and Process Scheduling": [
+      "Process Concept and PCB", "Process States", "Threads and Multithreading",
+      "Scheduling Criteria and Types of Schedulers", "Scheduling Algorithms (FCFS, SJF, SRTN, Priority, RR)"
+    ],
+    "M3 Process Synchronization and Deadlocks": [
+      "Concurrency and Race Condition", "Critical Section Problem", "Mutual Exclusion (Peterson, Hardware)",
+      "Semaphores and Mutex", "Classical Problems (Producer-Consumer, Readers-Writers, Dining Philosophers)",
+      "Deadlock Conditions", "Deadlock Prevention, Avoidance (Banker's Algorithm), Detection and Recovery"
+    ],
+    "M4 Memory Management": [
+      "Memory Partitioning (Fixed, Dynamic)", "Allocation Strategies (First, Best, Worst Fit)", "Paging",
+      "Segmentation", "Virtual Memory and Demand Paging", "Page Replacement (FIFO, LRU, Optimal)",
+      "Thrashing and TLB"
+    ],
+    "M5 File Management": [
+      "File Concepts and Operations", "File Organization and Access", "Directory Structures",
+      "File Allocation Methods", "Free Space Management"
+    ],
+    "M6 I/O Management": [
+      "I/O Devices and Organization", "Buffering", "Disk Structure",
+      "Disk Scheduling (FCFS, SSTF, SCAN, C-SCAN, LOOK)", "RAID"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Explain the concept of data independence. Discuss the differences between logical and physical data independence"
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Describe weak entity. Provide an example of weak entity and strong entity."
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "List and briefly explain SQL aggregate functions with suitable examples."
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Explain the concept of First Normal Form (1NF). Give example for the same."
+      },
+      {
+        "p": "e",
+        "m": 5,
+        "t": "Discuss conflict serializability with suitable example."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Describe the overall architecture of DBMS with suitable diagram."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "What is deadlock? Explain wait-die and wound-wait methods with suitable example."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Draw an E-R diagram for library management system. Convert it into relational schema."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain the following Relational Algebra operations with suitable example.\n1) Project 2) Select\n3) Union 4) Rename\n5) Set difference"
+      }
+    ]
+  }
+]

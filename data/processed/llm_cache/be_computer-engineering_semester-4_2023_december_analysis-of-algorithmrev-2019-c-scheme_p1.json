@@ -1,0 +1,124 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any four",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Explain recurrences and various methods to solve recurrences."
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Explain in brief the concept of Multistage graphs?"
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "Explain Asymptotic Notations."
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Define P class, NP Class, NP-hard, NP-complete."
+      },
+      {
+        "p": "e",
+        "m": 5,
+        "t": "What is greedy algorithm?"
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "What is Knuth Morris Pratt Method of Pattern Matching? Give Examples."
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Sort the following numbers using Merge Sort also, derive the time complexity of Merge Sort 7, 2, 9, 4, 3, 8, 6, 1."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Explain and differentiate between greedy knapsack and 0/1 knapsack."
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Explain Backtracking with n-queen problem."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Find the LCS for following strings\nString 1- AGGTAB\nString 2- GXTXAYB"
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Explain quick sort with algorithm and example."
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Find MST of following graph using prims and Kruskal's Algorithm.\n[Diagram: Graph with nodes 0-8. Edges: 0-1(4), 0-7(8), 1-2(6), 1-7(11), 2-3(7), 2-5(2), 2-6(4), 3-4(9), 3-6(14), 4-6(10), 5-6(6), 5-7(7), 6-7(1), 6-8(2)]"
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Write and explain sum of subset algorithm for n = 5, W = {2, 7, 8, 9, 15} M = 17."
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "Write notes on any two:",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write an algorithm to find the Minimum and Maximum values using divide and conquer strategy and also derive its complexity."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain Naive string-matching algorithm with example."
+      },
+      {
+        "p": "c",
+        "m": 10,
+        "t": "Find the shortest path from source vertex S using Dijkstra's algorithm.\n[Diagram: Graph with nodes s, a, b, c, d, g. Edges: s-a(1), s-b(5), a-b(2), a-c(2), a-d(1), b-d(2), c-d(3), c-g(1), d-g(2)]"
+      }
+    ]
+  }
+]

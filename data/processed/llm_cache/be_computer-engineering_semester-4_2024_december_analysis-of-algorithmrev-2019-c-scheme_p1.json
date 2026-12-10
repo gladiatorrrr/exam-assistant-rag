@@ -1,0 +1,80 @@
+[
+  {
+    "q": 1,
+    "instruction": "Question one is Compulsory.",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "What is job sequencing with deadlines? Let the number of jobs be n=4, with profits (P1, P2, P3, P4) = (100,10,15,27) and deadlines (d1, d2, d3, d4) = (2,1,2,1). (05) Solve the problem to find the optimal solution using greedy method."
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Write algorithm for insertion sort and sort the following elements using the same: 22, 15, 11, 16, 19. Show all the passes."
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "Give the algorithm to solve the N-Queen Problem using backtracking. Give any 2 solutions for the 4-Queen Problem."
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Show the steps and find number of shifts to find the Pattern \"aabc\" in the Text String \"abaaabccb\" using Naive String Matching Method."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain O, Ω and Θ notations with appropriate equations and graphs."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Solve the sum of subsets problem using backtracking for the following: n=4, m = 17, w = {2,7,8,15}. Show the entire state space tree and find all the solutions."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write an algorithm for Merge Sort. Derive its time complexity using the substitution method. Sort the following elements with using Merge Sort: 25, 11, 8, 39, 13, 12"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Find the single source shortest path for the following graph using Greedy Method. Take vertex A as the source vertex. [Diagram: Graph with nodes A, B, C, D, E. Edges: A-B (10), A-C (3), B-C (4), B-D (2), C-D (2), C-E (8), D-E (7), D-E (9)]"
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write algorithm for 0/1 knapsack using dynamic programming and obtain the solution to following 0/1 knapsack problem where: n = 4, Knapsack Capacity M = 5, Weights (W1, W2, W3, W4) = (2, 3, 4, 5) and profits (P1, P2, P3, P4) = (3, 4, 5, 6)."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain with an example how the Travelling Salesman Problem can be solved using Branch and Bound method."
+      }
+    ]
+  }
+]

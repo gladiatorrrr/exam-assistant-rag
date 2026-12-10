@@ -1,0 +1,17 @@
+{
+  "dbms_2024_may_Q1b": {
+    "text": "| T1 | T2 |\n|---|---|\n| read(A) | |\n| A := A - 50 | |\n| | read(A) |\n| | temp := A * 0.1 |\n| | A := A - temp |\n| | write(A) |\n| | read(B) |\n| write(A) | |\n| read(B) | |\n| B := B + 50 | |\n| write(B) | |\n| commit | |\n| | B := B + temp |\n| | write(B) |\n| | commit |\n\nDraw the precedence graph for above schedule?",
+    "type": "numerical"
+  },
+  "dbms_2023_may_Q4b": {
+    "module": "M5 Relational Database Design",
+    "topic": "Normal Forms (1NF, 2NF, 3NF, BCNF)"
+  },
+  "dbms_2025_may_Q2b": {
+    "module": "M5 Relational Database Design",
+    "topic": "Normal Forms (1NF, 2NF, 3NF, BCNF)"
+  },
+  "dbms_2023_may_Q1d": {
+    "type": "numerical"
+  }
+}

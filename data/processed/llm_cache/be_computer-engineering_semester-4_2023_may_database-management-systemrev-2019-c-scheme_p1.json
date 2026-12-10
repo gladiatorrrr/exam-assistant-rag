@@ -1,0 +1,63 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Identify different users of database management system"
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Convert following E-R diagram to relational schema\n[Diagram: ER Diagram with entities Account, Branch, Customer, Borrower, Loan. Relationships: Depositor (Account-Customer), Borrower (Customer-Loan), Account_branch (Account-Branch). Attributes: Account (Ac_no, Balance), Branch (b_city, b_name), Customer (c_city, c_name, street), Borrower (l_no), Loan (loan_number, amount)]."
+      },
+      {
+        "p": "c",
+        "m": null,
+        "t": "Explain all types of integrity constraints with an example?"
+      },
+      {
+        "p": "d",
+        "m": null,
+        "t": "List all functional dependencies satisfied by the relation.\n| X | Y | Z |\n|---|---|---|\n| X1 | Y1 | Z1 |\n| X1 | Y2 | Z1 |\n| X2 | Y2 | Z1 |\n| X2 | Y2 | Z1 |"
+      },
+      {
+        "p": "e",
+        "m": null,
+        "t": "Discuss Log based recovery with an example."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Discuss three layer schema architecture with suitable diagram. What is Data Independence? Explain types of data independence."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "What is deadlock? Give deadlock prevention methods with suitable example"
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Construct an ER diagram and convert it into a relational model for a company which has several employees working on different types of Projects. Several employees are working for one department, every department has a manager. Several employees are supervised by one employee. Employees have zero or more dependents"
+      }
+    ]
+  }
+]

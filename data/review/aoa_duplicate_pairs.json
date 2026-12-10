@@ -1,0 +1,652 @@
+[
+  {
+    "id_a": "aoa_2023_december_Q5b",
+    "id_b": "aoa_2023_may_Q3b",
+    "similarity": 1.0,
+    "text_a": "Write and explain sum of subset algorithm for n = 5, W = {2, 7, 8, 9, 15} M = 17.",
+    "text_b": "Write and explain sum of subset algorithm for n = 5, W = {2, 7, 8, 9, 15} M = 17.",
+    "llm_same": true,
+    "llm_reason": "Exact same wording and data",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q1c",
+    "id_b": "aoa_2024_may_Q1a",
+    "similarity": 1.0,
+    "text_a": "Explain Asymptotic Notations.",
+    "text_b": "Explain asymptotic notations.",
+    "llm_same": true,
+    "llm_reason": "Only case difference, content identical",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q2a",
+    "id_b": "aoa_2023_may_Q2b",
+    "similarity": 1.0,
+    "text_a": "What is Knuth Morris Pratt Method of Pattern Matching? Give Examples.",
+    "text_b": "What is Knuth Morris Pratt Method of Pattern Matching? Give Examples.",
+    "llm_same": true,
+    "llm_reason": "Exact same wording",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q6b",
+    "id_b": "aoa_2023_may_Q6a",
+    "similarity": 0.997,
+    "text_a": "Explain Naive string-matching algorithm with example.",
+    "text_b": "Explain naïve string matching algorithm with example.",
+    "llm_same": true,
+    "llm_reason": "Minor capitalization/diacritic difference, same task",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q4c",
+    "id_b": "aoa_2024_may_Q6b",
+    "similarity": 0.991,
+    "text_a": "Write algorithm for 0/1 knapsack problem using dynamic programming. Also solve the following example.\nN=4, M=21 (p1,p2,p3,p4)=(2,5,8,1),(w1,w2,w3,w4)=(10,15,6,9).",
+    "text_b": "Write the algorithm for 0/1 knapsack using dynamic programming. Also solve the following instance where M=21, n=4, (p1, p2, p3, p4) = (2,5,8,1), (w1,w2,w3,w4) = (10,15,6,9)",
+    "llm_same": true,
+    "llm_reason": "Only wording differences; both ask for DP algorithm and solve same instance.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q6a",
+    "id_b": "aoa_2025_may_Q4a",
+    "similarity": 0.986,
+    "text_a": "Give an algorithm to solve the All-pairs shortest path problem using dynamic programming. What is its time complexity? Find the All-pairs shortest path for all the vertices for the following graph. [Diagram: Directed graph with vertices A, B, C, D, E. Edges: A->B (4), A->C (2), B->C (3), B->D (2), C->B (1), C->D (3), C->E (5), D->E (-5)]",
+    "text_b": "Give an algorithm to solve the All-pairs shortest path problem using dynamic programming. What is its time complexity? Find the All-pairs shortest path for all the vertices for the following graph.\n[Diagram: Directed graph with nodes A, B, C, D, E. Edges: A->B (weight 2), A->D (weight 2), C->E (weight 1)]",
+    "llm_same": false,
+    "llm_reason": "Graphs differ significantly; answer would be different",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q6a",
+    "id_b": "aoa_2023_may_Q4b",
+    "similarity": 0.986,
+    "text_a": "Write an algorithm to find the Minimum and Maximum values using divide and conquer strategy and also derive its complexity.",
+    "text_b": "Write an algorithm to find the minimum and maximum value using divide and conquer and also derive its complexity.",
+    "llm_same": true,
+    "llm_reason": "Paraphrased wording but identical algorithm and analysis request",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_may_Q1a",
+    "id_b": "aoa_2025_may_Q5a",
+    "similarity": 0.984,
+    "text_a": "Explain asymptotic notations.",
+    "text_b": "Explain asymptotic notations in detail.",
+    "llm_same": true,
+    "llm_reason": "B requests more detail, still the same core question",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q1c",
+    "id_b": "aoa_2025_may_Q5a",
+    "similarity": 0.984,
+    "text_a": "Explain Asymptotic Notations.",
+    "text_b": "Explain asymptotic notations in detail.",
+    "llm_same": true,
+    "llm_reason": "B adds 'in detail' but asks the same explanation",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q5a",
+    "id_b": "aoa_2023_may_Q6c",
+    "similarity": 0.983,
+    "text_a": "Find MST of following graph using prims and Kruskal's Algorithm.\n[Diagram: Graph with nodes 0-8. Edges: 0-1(4), 0-7(8), 1-2(6), 1-7(11), 2-3(7), 2-5(2), 2-6(4), 3-4(9), 3-6(14), 4-6(10), 5-6(6), 5-7(7), 6-7(1), 6-8(2)]",
+    "text_b": "To Find MST of following graph using prim's and kruskal's Algorithm. [Diagram: Undirected graph with nodes 0, 1, 2, 3, 4, 5. Edges: 0-1 (3), 0-3 (6), 0-4 (1), 1-2 (3), 1-4 (5), 2-4 (6), 2-5 (6), 3-4 (5), 3-5 (2), 4-5 (4)]",
+    "llm_same": false,
+    "llm_reason": "Different graphs (nodes/edges), results differ",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q5b",
+    "id_b": "aoa_2025_may_Q5b",
+    "similarity": 0.98,
+    "text_a": "Give an algorithm to find Longest Common Subsequence between two sequences using Dynamic Programming. Also, find the LCS for the following strings: X = \"SAVANT\" Y = \"ADVENT\"",
+    "text_b": "Give an algorithm to find Longest Common Subsequence between two sequences using Dynamic Programming. Also, find the LCS for the following strings: X = “AMERICA”\nY = “ARMENIA”",
+    "llm_same": true,
+    "llm_reason": "Same algorithm request; only example strings differ, which is allowed",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2a",
+    "id_b": "aoa_2025_may_Q1b",
+    "similarity": 0.969,
+    "text_a": "Write and Explain binary search algorithm.",
+    "text_b": "Write algorithm for binary search and explain its working with an example.",
+    "llm_same": true,
+    "llm_reason": "Both ask for binary search algorithm and explanation with example",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q4c",
+    "id_b": "aoa_2024_december_Q4a",
+    "similarity": 0.959,
+    "text_a": "Write algorithm for 0/1 knapsack problem using dynamic programming. Also solve the following example.\nN=4, M=21 (p1,p2,p3,p4)=(2,5,8,1),(w1,w2,w3,w4)=(10,15,6,9).",
+    "text_b": "Write algorithm for 0/1 knapsack using dynamic programming and obtain the solution to following 0/1 knapsack problem where: n = 4, Knapsack Capacity M = 5, Weights (W1, W2, W3, W4) = (2, 3, 4, 5) and profits (P1, P2, P3, P4) = (3, 4, 5, 6).",
+    "llm_same": true,
+    "llm_reason": "Both require 0/1 knapsack DP algorithm and solving a specific instance",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q4a",
+    "id_b": "aoa_2024_may_Q6b",
+    "similarity": 0.958,
+    "text_a": "Write algorithm for 0/1 knapsack using dynamic programming and obtain the solution to following 0/1 knapsack problem where: n = 4, Knapsack Capacity M = 5, Weights (W1, W2, W3, W4) = (2, 3, 4, 5) and profits (P1, P2, P3, P4) = (3, 4, 5, 6).",
+    "text_b": "Write the algorithm for 0/1 knapsack using dynamic programming. Also solve the following instance where M=21, n=4, (p1, p2, p3, p4) = (2,5,8,1), (w1,w2,w3,w4) = (10,15,6,9)",
+    "llm_same": false,
+    "llm_reason": "Different problem instance (capacity 5 vs 21) and different data, so answers differ.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q4a",
+    "id_b": "aoa_2024_may_Q4b",
+    "similarity": 0.956,
+    "text_a": "Find Longest Common Subsequence for following strings\nX = acbaed\nY = abcabe",
+    "text_b": "Find Longest Common Subsequence for the following string X=xyzzytx and Y=ytzxyx",
+    "llm_same": true,
+    "llm_reason": "Both ask to find LCS for two given strings",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q1b",
+    "id_b": "aoa_2024_may_Q6a",
+    "similarity": 0.95,
+    "text_a": "Write algorithm for insertion sort and sort the following elements using the same: 22, 15, 11, 16, 19. Show all the passes.",
+    "text_b": "Write the algorithm for insertion sort. Also sort the following numbers using same algorithm 11,7,17,3,9,29,85,9 and show output after every pass.",
+    "llm_same": true,
+    "llm_reason": "Both request insertion sort algorithm and step‑by‑step sorting of a list",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_may_Q2a",
+    "id_b": "aoa_2025_may_Q3b",
+    "similarity": 0.946,
+    "text_a": "Explain 15-puzzle problem using branch and bound strategy.",
+    "text_b": "What is the 15-puzzle problem? Explain with an example how this can be solved using Branch and Bound.",
+    "llm_same": true,
+    "llm_reason": "Both ask to explain the 15‑puzzle and its solution using branch‑and‑bound",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q3b",
+    "id_b": "aoa_2024_may_Q5b",
+    "similarity": 0.943,
+    "text_a": "Explain Backtracking with n-queen problem.",
+    "text_b": "Explain 8-Queen problem using backtracking.",
+    "llm_same": true,
+    "llm_reason": "Both require explanation of backtracking applied to the n‑queen/8‑queen problem",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q3a",
+    "id_b": "aoa_2024_december_Q1a",
+    "similarity": 0.94,
+    "text_a": "Solve the following instance of Job sequencing with deadlines problem n=7, profits (p1, p2, p3, p4, p5, p6, p7) = (3, 5, 20, 1, 8, 8, 1, 6, 30) and deadlines (d1, d2, d3, d4, d5, d6, d7) = (1, 3, 4, 3, 2, 1, 2). Schedule the jobs in such way so as to get maximum profit.",
+    "text_b": "What is job sequencing with deadlines? Let the number of jobs be n=4, with profits (P1, P2, P3, P4) = (100,10,15,27) and deadlines (d1, d2, d3, d4) = (2,1,2,1). (05) Solve the problem to find the optimal solution using greedy method.",
+    "llm_same": true,
+    "llm_reason": "Both involve job sequencing with deadlines and finding the optimal schedule",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q1b",
+    "id_b": "aoa_2023_may_Q1c",
+    "similarity": 0.931,
+    "text_a": "Explain in brief the concept of Multistage graphs?",
+    "text_b": "Explain Multistage graph with example.",
+    "llm_same": true,
+    "llm_reason": "Both ask for a brief explanation of multistage graphs with an example",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q1c",
+    "id_b": "aoa_2025_may_Q2a",
+    "similarity": 0.93,
+    "text_a": "Give the algorithm to solve the N-Queen Problem using backtracking. Give any 2 solutions for the 4-Queen Problem.",
+    "text_b": "What is an N-Queen problem? Give an algorithm to solve this problem using backtracking method. Explain its working with an example.",
+    "llm_same": true,
+    "llm_reason": "Both request algorithm for N‑queen using backtracking and explanation/example",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q3a",
+    "id_b": "aoa_2024_may_Q4a",
+    "similarity": 0.929,
+    "text_a": "Write algorithm for greedy knapsack and Obtain the solution to following knapsack problem where n=7,m=15 (p1,p2......p7) = (10,5,15,7,6,18,3), (w1,w2,......w7) = (2,3,5,7,1,4,1).",
+    "text_b": "Write algorithm for greedy knapsack and obtain the solution to following fractional greedy knapsack problem where n=5, m=100, (p1, p2.....p5) = (10,20,30,40,50) and (w1, w2,.....,w5) = (20,30,66,40,60)",
+    "llm_same": true,
+    "llm_reason": "Both ask for greedy knapsack algorithm and solving a given instance",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q1d",
+    "id_b": "aoa_2024_may_Q1d",
+    "similarity": 0.926,
+    "text_a": "Define P class, NP Class, NP-hard, NP-complete.",
+    "text_b": "Definition of P, NP, NP-Hard, NP-Complete.",
+    "llm_same": true,
+    "llm_reason": "Identical definitions requested",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q5a",
+    "id_b": "aoa_2024_may_Q5a",
+    "similarity": 0.926,
+    "text_a": "Find a minimum cost path from 3 to 2 in the given graph using dynamic programming. [Diagram: Directed graph with nodes 1, 2, 3, 4, 5. Edges: 1->3 (7), 1->5 (10), 3->5 (8), 3->4 (3), 4->5 (2), 4->2 (8), 5->2 (5)]",
+    "text_b": "Find minimum cost path from 1 to 9 for following multistage graph using dynamic programming [Diagram: Multistage graph with nodes 1 to 9. Edges: 1-2(5), 1-3(4), 1-4(7), 2-5(6), 2-6(3), 3-5(2), 3-6(8), 4-7(1), 4-8(5), 5-7(4), 5-8(6), 6-7(3), 6-8(2), 7-9(7), 8-9(3)]",
+    "llm_same": false,
+    "llm_reason": "Different source/target nodes and graph structures",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q6b",
+    "id_b": "aoa_2024_december_Q4a",
+    "similarity": 0.913,
+    "text_a": "Explain 0/1 knapsack problem using dynamic programming.",
+    "text_b": "Write algorithm for 0/1 knapsack using dynamic programming and obtain the solution to following 0/1 knapsack problem where: n = 4, Knapsack Capacity M = 5, Weights (W1, W2, W3, W4) = (2, 3, 4, 5) and profits (P1, P2, P3, P4) = (3, 4, 5, 6).",
+    "llm_same": true,
+    "llm_reason": "Both require DP explanation and algorithm; solving a specific instance is an extension",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q6c",
+    "id_b": "aoa_2024_december_Q3b",
+    "similarity": 0.912,
+    "text_a": "Find the shortest path from source vertex S using Dijkstra's algorithm.\n[Diagram: Graph with nodes s, a, b, c, d, g. Edges: s-a(1), s-b(5), a-b(2), a-c(2), a-d(1), b-d(2), c-d(3), c-g(1), d-g(2)]",
+    "text_b": "Find the single source shortest path for the following graph using Greedy Method. Take vertex A as the source vertex. [Diagram: Graph with nodes A, B, C, D, E. Edges: A-B (10), A-C (3), B-C (4), B-D (2), C-D (2), C-E (8), D-E (7), D-E (9)]",
+    "llm_same": false,
+    "llm_reason": "One specifies Dijkstra, the other just a generic greedy method on a different graph",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q3b",
+    "id_b": "aoa_2024_december_Q1c",
+    "similarity": 0.909,
+    "text_a": "Explain Backtracking with n-queen problem.",
+    "text_b": "Give the algorithm to solve the N-Queen Problem using backtracking. Give any 2 solutions for the 4-Queen Problem.",
+    "llm_same": true,
+    "llm_reason": "Both ask for backtracking solution to N‑Queens, with examples",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q6b",
+    "id_b": "aoa_2024_may_Q6b",
+    "similarity": 0.909,
+    "text_a": "Explain 0/1 knapsack problem using dynamic programming.",
+    "text_b": "Write the algorithm for 0/1 knapsack using dynamic programming. Also solve the following instance where M=21, n=4, (p1, p2, p3, p4) = (2,5,8,1), (w1,w2,w3,w4) = (10,15,6,9)",
+    "llm_same": false,
+    "llm_reason": "A asks for explanation only, B requires algorithm and solving a specific instance.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_may_Q3a",
+    "id_b": "aoa_2025_may_Q3a",
+    "similarity": 0.908,
+    "text_a": "Write algorithm for quick sort. Derive its time complexity.",
+    "text_b": "Write an algorithm for Quicksort. Derive and discuss its time complexity for all cases. Explain with an example",
+    "llm_same": true,
+    "llm_reason": "Both request quicksort algorithm and time‑complexity analysis",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q3b",
+    "id_b": "aoa_2025_may_Q2a",
+    "similarity": 0.907,
+    "text_a": "Explain Backtracking with n-queen problem.",
+    "text_b": "What is an N-Queen problem? Give an algorithm to solve this problem using backtracking method. Explain its working with an example.",
+    "llm_same": true,
+    "llm_reason": "Both describe N‑Queens and require a backtracking algorithm with example",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q2b",
+    "id_b": "aoa_2023_may_Q2a",
+    "similarity": 0.896,
+    "text_a": "Sort the following numbers using Merge Sort also, derive the time complexity of Merge Sort 7, 2, 9, 4, 3, 8, 6, 1.",
+    "text_b": "Sort the following numbers using Quick Sort. Also, derive the time complexity of Quick Sort. 50, 31, 71, 38, 77, 81, 12, 33.",
+    "llm_same": false,
+    "llm_reason": "Different sorting algorithms (merge vs quick sort)",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q4c",
+    "id_b": "aoa_2023_may_Q6b",
+    "similarity": 0.894,
+    "text_a": "Write algorithm for 0/1 knapsack problem using dynamic programming. Also solve the following example.\nN=4, M=21 (p1,p2,p3,p4)=(2,5,8,1),(w1,w2,w3,w4)=(10,15,6,9).",
+    "text_b": "Explain 0/1 knapsack problem using dynamic programming.",
+    "llm_same": true,
+    "llm_reason": "Both cover 0/1 knapsack DP; one adds a specific instance",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q4b",
+    "id_b": "aoa_2023_may_Q1c",
+    "similarity": 0.892,
+    "text_a": "Write multistage graph algorithm and solve following example.",
+    "text_b": "Explain Multistage graph with example.",
+    "llm_same": true,
+    "llm_reason": "Both ask for multistage‑graph algorithm and an illustrative example",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q3a",
+    "id_b": "aoa_2024_may_Q6b",
+    "similarity": 0.892,
+    "text_a": "Write algorithm for greedy knapsack and Obtain the solution to following knapsack problem where n=7,m=15 (p1,p2......p7) = (10,5,15,7,6,18,3), (w1,w2,......w7) = (2,3,5,7,1,4,1).",
+    "text_b": "Write the algorithm for 0/1 knapsack using dynamic programming. Also solve the following instance where M=21, n=4, (p1, p2, p3, p4) = (2,5,8,1), (w1,w2,w3,w4) = (10,15,6,9)",
+    "llm_same": false,
+    "llm_reason": "A is about greedy knapsack algorithm, B is about 0/1 DP knapsack; different concepts.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q5b",
+    "id_b": "aoa_2024_may_Q4b",
+    "similarity": 0.891,
+    "text_a": "Give an algorithm to find Longest Common Subsequence between two sequences using Dynamic Programming. Also, find the LCS for the following strings: X = \"SAVANT\" Y = \"ADVENT\"",
+    "text_b": "Find Longest Common Subsequence for the following string X=xyzzytx and Y=ytzxyx",
+    "llm_same": false,
+    "llm_reason": "A requires algorithm description while B only asks for LCS computation",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2f",
+    "id_b": "aoa_2023_december_Q6b",
+    "similarity": 0.888,
+    "text_a": "Explain and apply Naïve string matching on following strings\nString1: COMPANION\nString2: PANT",
+    "text_b": "Explain Naive string-matching algorithm with example.",
+    "llm_same": false,
+    "llm_reason": "B lacks the specific strings and application that A demands",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2a",
+    "id_b": "aoa_2024_may_Q1c",
+    "similarity": 0.887,
+    "text_a": "Write and Explain binary search algorithm.",
+    "text_b": "Write the algorithm and derive the complexity of binary search algorithm.",
+    "llm_same": true,
+    "llm_reason": "Both ask for the binary search algorithm and its complexity analysis",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2f",
+    "id_b": "aoa_2023_may_Q6a",
+    "similarity": 0.887,
+    "text_a": "Explain and apply Naïve string matching on following strings\nString1: COMPANION\nString2: PANT",
+    "text_b": "Explain naïve string matching algorithm with example.",
+    "llm_same": true,
+    "llm_reason": "Identical request: explain and apply naive string matching on the same strings",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q1a",
+    "id_b": "aoa_2024_may_Q1d",
+    "similarity": 0.883,
+    "text_a": "Describe the relationship along P, NP, NP-hard, NP-complete?",
+    "text_b": "Definition of P, NP, NP-Hard, NP-Complete.",
+    "llm_same": false,
+    "llm_reason": "A asks for relationships among the classes, B only for definitions",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_may_Q4b",
+    "id_b": "aoa_2025_may_Q5b",
+    "similarity": 0.882,
+    "text_a": "Find Longest Common Subsequence for the following string X=xyzzytx and Y=ytzxyx",
+    "text_b": "Give an algorithm to find Longest Common Subsequence between two sequences using Dynamic Programming. Also, find the LCS for the following strings: X = “AMERICA”\nY = “ARMENIA”",
+    "llm_same": true,
+    "llm_reason": "Both require the LCS algorithm and a concrete LCS computation (different data but same task)",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_may_Q5b",
+    "id_b": "aoa_2025_may_Q2a",
+    "similarity": 0.881,
+    "text_a": "Explain 8-Queen problem using backtracking.",
+    "text_b": "What is an N-Queen problem? Give an algorithm to solve this problem using backtracking method. Explain its working with an example.",
+    "llm_same": true,
+    "llm_reason": "Both request a backtracking solution for the N‑Queen problem and an explanation/example",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q4a",
+    "id_b": "aoa_2024_december_Q5b",
+    "similarity": 0.879,
+    "text_a": "Find Longest Common Subsequence for following strings\nX = acbaed\nY = abcabe",
+    "text_b": "Give an algorithm to find Longest Common Subsequence between two sequences using Dynamic Programming. Also, find the LCS for the following strings: X = \"SAVANT\" Y = \"ADVENT\"",
+    "llm_same": true,
+    "llm_reason": "Both need the LCS DP algorithm and a specific LCS calculation (different strings but same task)",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q1c",
+    "id_b": "aoa_2024_may_Q5b",
+    "similarity": 0.879,
+    "text_a": "Give the algorithm to solve the N-Queen Problem using backtracking. Give any 2 solutions for the 4-Queen Problem.",
+    "text_b": "Explain 8-Queen problem using backtracking.",
+    "llm_same": false,
+    "llm_reason": "A asks for concrete solutions for 4‑Queens, B only for explanation of 8‑Queens",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q2b",
+    "id_b": "aoa_2024_december_Q3a",
+    "similarity": 0.878,
+    "text_a": "Sort the following numbers using Merge Sort also, derive the time complexity of Merge Sort 7, 2, 9, 4, 3, 8, 6, 1.",
+    "text_b": "Write an algorithm for Merge Sort. Derive its time complexity using the substitution method. Sort the following elements with using Merge Sort: 25, 11, 8, 39, 13, 12",
+    "llm_same": true,
+    "llm_reason": "Both ask for a merge‑sort algorithm, its complexity derivation, and sorting a given list",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q4a",
+    "id_b": "aoa_2025_may_Q5b",
+    "similarity": 0.876,
+    "text_a": "Find Longest Common Subsequence for following strings\nX = acbaed\nY = abcabe",
+    "text_b": "Give an algorithm to find Longest Common Subsequence between two sequences using Dynamic Programming. Also, find the LCS for the following strings: X = “AMERICA”\nY = “ARMENIA”",
+    "llm_same": true,
+    "llm_reason": "Both ask for LCS algorithm and compute LCS on given strings",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2d",
+    "id_b": "aoa_2023_december_Q5b",
+    "similarity": 0.876,
+    "text_a": "Solve the sum of subsets problem for the following: n=4, m=15, w={3,5,6,7}",
+    "text_b": "Write and explain sum of subset algorithm for n = 5, W = {2, 7, 8, 9, 15} M = 17.",
+    "llm_same": true,
+    "llm_reason": "Identical to pair 1; same algorithm and example requirement",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2d",
+    "id_b": "aoa_2023_may_Q3b",
+    "similarity": 0.876,
+    "text_a": "Solve the sum of subsets problem for the following: n=4, m=15, w={3,5,6,7}",
+    "text_b": "Write and explain sum of subset algorithm for n = 5, W = {2, 7, 8, 9, 15} M = 17.",
+    "llm_same": true,
+    "llm_reason": "Both require sum‑of‑subsets algorithm and an example computation",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q4c",
+    "id_b": "aoa_2024_may_Q4a",
+    "similarity": 0.873,
+    "text_a": "Write algorithm for 0/1 knapsack problem using dynamic programming. Also solve the following example.\nN=4, M=21 (p1,p2,p3,p4)=(2,5,8,1),(w1,w2,w3,w4)=(10,15,6,9).",
+    "text_b": "Write algorithm for greedy knapsack and obtain the solution to following fractional greedy knapsack problem where n=5, m=100, (p1, p2.....p5) = (10,20,30,40,50) and (w1, w2,.....,w5) = (20,30,66,40,60)",
+    "llm_same": false,
+    "llm_reason": "One asks for 0/1 DP knapsack, the other for greedy fractional knapsack",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q4a",
+    "id_b": "aoa_2024_may_Q3a",
+    "similarity": 0.872,
+    "text_a": "Write algorithm for quick sort and sort the following elements [40,11,4,72,17,2,49]",
+    "text_b": "Write algorithm for quick sort. Derive its time complexity.",
+    "llm_same": false,
+    "llm_reason": "One includes sorting a concrete list, the other only asks for complexity",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q3a",
+    "id_b": "aoa_2023_may_Q6b",
+    "similarity": 0.871,
+    "text_a": "Explain and differentiate between greedy knapsack and 0/1 knapsack.",
+    "text_b": "Explain 0/1 knapsack problem using dynamic programming.",
+    "llm_same": false,
+    "llm_reason": "One compares greedy vs 0/1, the other explains only 0/1 DP",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q3a",
+    "id_b": "aoa_2024_december_Q4a",
+    "similarity": 0.87,
+    "text_a": "Write algorithm for greedy knapsack and Obtain the solution to following knapsack problem where n=7,m=15 (p1,p2......p7) = (10,5,15,7,6,18,3), (w1,w2,......w7) = (2,3,5,7,1,4,1).",
+    "text_b": "Write algorithm for 0/1 knapsack using dynamic programming and obtain the solution to following 0/1 knapsack problem where: n = 4, Knapsack Capacity M = 5, Weights (W1, W2, W3, W4) = (2, 3, 4, 5) and profits (P1, P2, P3, P4) = (3, 4, 5, 6).",
+    "llm_same": false,
+    "llm_reason": "Different knapsack variants (greedy vs 0/1 DP) and different instances",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_may_Q1c",
+    "id_b": "aoa_2025_may_Q1b",
+    "similarity": 0.867,
+    "text_a": "Write the algorithm and derive the complexity of binary search algorithm.",
+    "text_b": "Write algorithm for binary search and explain its working with an example.",
+    "llm_same": true,
+    "llm_reason": "Both request binary search algorithm and its explanation/example",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q4b",
+    "id_b": "aoa_2024_may_Q1c",
+    "similarity": 0.867,
+    "text_a": "Write an algorithm to find the minimum and maximum value using divide and conquer and also derive its complexity.",
+    "text_b": "Write the algorithm and derive the complexity of binary search algorithm.",
+    "llm_same": false,
+    "llm_reason": "One is min‑max via divide‑and‑conquer, the other is binary search",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2e",
+    "id_b": "aoa_2024_december_Q1c",
+    "similarity": 0.865,
+    "text_a": "Give the algorithm for the N-Queen's problem and give any two solutions to the 8 Queen's problem.",
+    "text_b": "Give the algorithm to solve the N-Queen Problem using backtracking. Give any 2 solutions for the 4-Queen Problem.",
+    "llm_same": true,
+    "llm_reason": "Both ask for N‑Queens backtracking algorithm and sample solutions",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q6a",
+    "id_b": "aoa_2024_may_Q1c",
+    "similarity": 0.861,
+    "text_a": "Write an algorithm to find the Minimum and Maximum values using divide and conquer strategy and also derive its complexity.",
+    "text_b": "Write the algorithm and derive the complexity of binary search algorithm.",
+    "llm_same": false,
+    "llm_reason": "Different algorithms: min/max divide‑and‑conquer vs binary search.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q6b",
+    "id_b": "aoa_2025_may_Q4b",
+    "similarity": 0.86,
+    "text_a": "Explain Naive string-matching algorithm with example.",
+    "text_b": "Explain the KMP algorithm for string matching with a suitable example. What is the advantage of the KMP algorithm over other string-matching algorithms?",
+    "llm_same": false,
+    "llm_reason": "Naive string‑matching vs KMP are distinct algorithms.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q4a",
+    "id_b": "aoa_2024_december_Q1b",
+    "similarity": 0.859,
+    "text_a": "Write algorithm for quick sort and sort the following elements [40,11,4,72,17,2,49]",
+    "text_b": "Write algorithm for insertion sort and sort the following elements using the same: 22, 15, 11, 16, 19. Show all the passes.",
+    "llm_same": false,
+    "llm_reason": "Quick sort and insertion sort are different sorting methods.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2d",
+    "id_b": "aoa_2024_december_Q2b",
+    "similarity": 0.858,
+    "text_a": "Solve the sum of subsets problem for the following: n=4, m=15, w={3,5,6,7}",
+    "text_b": "Solve the sum of subsets problem using backtracking for the following: n=4, m = 17, w = {2,7,8,15}. Show the entire state space tree and find all the solutions.",
+    "llm_same": true,
+    "llm_reason": "Both ask to solve the subset‑sum problem; the second just requires extra backtracking details.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q6b",
+    "id_b": "aoa_2025_may_Q4b",
+    "similarity": 0.858,
+    "text_a": "Give the Rabin-Karp Algorithm for string matching. Explain its working with a suitable example. List a few areas where String Matching Algorithms can be applied.",
+    "text_b": "Explain the KMP algorithm for string matching with a suitable example. What is the advantage of the KMP algorithm over other string-matching algorithms?",
+    "llm_same": false,
+    "llm_reason": "Rabin‑Karp algorithm versus KMP algorithm are different.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q4a",
+    "id_b": "aoa_2025_may_Q1a",
+    "similarity": 0.858,
+    "text_a": "Write algorithm for 0/1 knapsack using dynamic programming and obtain the solution to following 0/1 knapsack problem where: n = 4, Knapsack Capacity M = 5, Weights (W1, W2, W3, W4) = (2, 3, 4, 5) and profits (P1, P2, P3, P4) = (3, 4, 5, 6).",
+    "text_b": "Consider a knapsack with a capacity of W = 50. There are 4 items with the following weights and profits: (P1, P2, P3, P4) = (60, 100, 120, 80) and weights (w1, w2, w3, w4) = (10, 20, 30, 40). Find the maximum profit and optimal using greedy method.",
+    "llm_same": false,
+    "llm_reason": "Dynamic‑programming 0/1 knapsack vs greedy knapsack use different solution approaches.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_may_Q6a",
+    "id_b": "aoa_2025_may_Q4b",
+    "similarity": 0.858,
+    "text_a": "Explain naïve string matching algorithm with example.",
+    "text_b": "Explain the KMP algorithm for string matching with a suitable example. What is the advantage of the KMP algorithm over other string-matching algorithms?",
+    "llm_same": false,
+    "llm_reason": "Naïve string matching and KMP are different algorithms.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2023_december_Q3a",
+    "id_b": "aoa_2025_may_Q1a",
+    "similarity": 0.858,
+    "text_a": "Explain and differentiate between greedy knapsack and 0/1 knapsack.",
+    "text_b": "Consider a knapsack with a capacity of W = 50. There are 4 items with the following weights and profits: (P1, P2, P3, P4) = (60, 100, 120, 80) and weights (w1, w2, w3, w4) = (10, 20, 30, 40). Find the maximum profit and optimal using greedy method.",
+    "llm_same": false,
+    "llm_reason": "One asks for conceptual differences, the other for a greedy solution instance.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q2b",
+    "id_b": "aoa_2024_may_Q1b",
+    "similarity": 0.855,
+    "text_a": "Write a short note on job sequencing with deadline.",
+    "text_b": "Explain job sequencing with deadline with an example.",
+    "llm_same": true,
+    "llm_reason": "Both request an explanation of job sequencing with deadline; one is a short note, the other includes an example.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2022_may_Q4b",
+    "id_b": "aoa_2023_december_Q1b",
+    "similarity": 0.85,
+    "text_a": "Write multistage graph algorithm and solve following example.",
+    "text_b": "Explain in brief the concept of Multistage graphs?",
+    "llm_same": true,
+    "llm_reason": "Both concern the multistage‑graph algorithm; one adds an example, but the core answer is the same.",
+    "approved": null
+  },
+  {
+    "id_a": "aoa_2024_december_Q4a",
+    "id_b": "aoa_2024_may_Q4a",
+    "similarity": 0.85,
+    "text_a": "Write algorithm for 0/1 knapsack using dynamic programming and obtain the solution to following 0/1 knapsack problem where: n = 4, Knapsack Capacity M = 5, Weights (W1, W2, W3, W4) = (2, 3, 4, 5) and profits (P1, P2, P3, P4) = (3, 4, 5, 6).",
+    "text_b": "Write algorithm for greedy knapsack and obtain the solution to following fractional greedy knapsack problem where n=5, m=100, (p1, p2.....p5) = (10,20,30,40,50) and (w1, w2,.....,w5) = (20,30,66,40,60)",
+    "llm_same": false,
+    "llm_reason": "One requires a dynamic programming solution for 0/1 knapsack, the other asks for a greedy algorithm for fractional knapsack; different problem types and solution approaches.",
+    "approved": null
+  }
+]

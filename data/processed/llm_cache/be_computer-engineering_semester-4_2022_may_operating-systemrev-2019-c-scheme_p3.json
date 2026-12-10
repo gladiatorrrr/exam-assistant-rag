@@ -1,0 +1,64 @@
+[
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "D",
+        "m": null,
+        "t": "What is the producer consumer problem? Provide solution to producer consumer problem using semaphores.",
+        "cont": true
+      },
+      {
+        "p": "E",
+        "m": null,
+        "t": "Give details of file organization types."
+      },
+      {
+        "p": "F",
+        "m": null,
+        "t": "Give details of IO Buffering techniques."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "Solve any Two Questions out of Three",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Consider the following set of processes.\n\n| Process | Burst Time | Arrival Time | Priority |\n|---|---|---|---|\n| P1 | 0 | 4 | 2(L) |\n| P2 | 1 | 2 | 4 |\n| P3 | 2 | 3 | 6 |\n| P4 | 3 | 5 | 10 |\n| P5 | 4 | 1 | 8 |\n| P6 | 5 | 4 | 12 (H) |\n| P7 | 6 | 6 | 9 |\n\nNote Higher number is having higher priority.\n\n1. Draw Gantt chart for SJF-Preemptive Scheduling and Preemptive Priority scheduling.\n2. Calculate average waiting time, average turnaround time and average response time for the scheduling algorithms."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Define Deadlocks. Explain the necessary & sufficient conditions of deadlock. Suggest techniques to avoid deadlock."
+      },
+      {
+        "p": "C",
+        "m": 10,
+        "t": "Given five memory partition of 100 KB, 500 KB, 200 KB, 300 KB, and 600 KB (in order), how would the first-fit, best-fit and worst-fit algorithms place processes of P1=212 KB, P2=417 KB, P3=112 KB and P4=426 KB (in order)? Which algorithm makes the most efficient use of memory? Use fixed size Dynamic partitioning method."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 5,
+        "t": "Solve any Two\ni. Describe Disk Scheduling algorithms with example\nii. Explain with the help of a diagram how the system call will be generated?\niii. Explain the effect of page size on performance."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Solve any One\ni. Describe Disk Scheduling algorithms with example\nii. Explain File Allocation methods in detail."
+      }
+    ]
+  }
+]

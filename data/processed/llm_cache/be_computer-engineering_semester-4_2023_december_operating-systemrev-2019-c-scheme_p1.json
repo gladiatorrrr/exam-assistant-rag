@@ -1,0 +1,129 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Explain Goals and objectives of OS"
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Differentiate between Preemptive and Non-preemptive scheduling algorithms"
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "Explain Resource Allocation Graph with an example"
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Write in detail about Memory Management Requirements"
+      },
+      {
+        "p": "e",
+        "m": 5,
+        "t": "Discuss File access methods"
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Discuss Producer and Consumer problem with solution using Semaphore"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain different structures of Operating System"
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "What is the role of PCB? Explain the structure of PCB with its disadvantages."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain Deadlock Avoidance algorithms with example."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain Page Replacement Strategies with suitable examples"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Discuss in detail about Disk Scheduling Algorithms with an examples"
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain Memory Allocation Strategies with suitable examples"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain Five state Process model with two suspended states"
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "Write short notes on Following",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Concept of Multithreading"
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Principles of Concurrency"
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "TLB"
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "File Directories"
+      }
+    ]
+  }
+]

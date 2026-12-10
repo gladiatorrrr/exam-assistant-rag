@@ -1,0 +1,682 @@
+[
+  {
+    "id_a": "dbms_2023_may_Q1c",
+    "id_b": "dbms_2024_december_Q4b",
+    "similarity": 1.0,
+    "text_a": "Explain all types of integrity constraints with an example?",
+    "text_b": "Explain all types of integrity constraints with an example?",
+    "llm_same": true,
+    "llm_reason": "Identical wording, only punctuation differs",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q4b",
+    "id_b": "dbms_2023_may_Q4b",
+    "similarity": 1.0,
+    "text_a": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example.",
+    "text_b": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example.",
+    "llm_same": true,
+    "llm_reason": "Identical wording",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q6a",
+    "id_b": "dbms_2023_may_Q6a",
+    "similarity": 1.0,
+    "text_a": "Conversion of Specialization to relational schema with suitable example",
+    "text_b": "Conversion of Specialization to relational schema with suitable example",
+    "llm_same": true,
+    "llm_reason": "Identical wording",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q6d",
+    "id_b": "dbms_2023_may_Q6d",
+    "similarity": 1.0,
+    "text_a": "Triggers",
+    "text_b": "Triggers",
+    "llm_same": true,
+    "llm_reason": "Exact same single-word prompt",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q6e",
+    "id_b": "dbms_2023_may_Q6b",
+    "similarity": 1.0,
+    "text_a": "Types of attributes",
+    "text_b": "Types of attributes",
+    "llm_same": true,
+    "llm_reason": "Exact same phrase",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q4b",
+    "id_b": "dbms_2024_may_Q4b",
+    "similarity": 0.998,
+    "text_a": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example.",
+    "text_b": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with examples.",
+    "llm_same": true,
+    "llm_reason": "Same as pair 5, minor pluralization",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q4b",
+    "id_b": "dbms_2024_may_Q4b",
+    "similarity": 0.998,
+    "text_a": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example.",
+    "text_b": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with examples.",
+    "llm_same": true,
+    "llm_reason": "Only difference is 'example' vs 'examples', still same task",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q5a",
+    "id_b": "dbms_2023_may_Q5a",
+    "similarity": 0.987,
+    "text_a": "Describe ACID properties with examples",
+    "text_b": "Describe ACID properties with example.",
+    "llm_same": true,
+    "llm_reason": "Only singular/plural of 'example', same requirement",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q2b",
+    "id_b": "dbms_2024_may_Q5b",
+    "similarity": 0.98,
+    "text_a": "What is deadlock? Explain wait-die and wound-wait methods with suitable example.",
+    "text_b": "What is Deadlock. Explain wait-die and wound-wait methods with suitable example.",
+    "llm_same": true,
+    "llm_reason": "Capitalization difference only",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q2a",
+    "id_b": "dbms_2024_december_Q2a",
+    "similarity": 0.978,
+    "text_a": "Describe the overall architecture of DBMS with suitable diagram.",
+    "text_b": "Explain overall architecture of DBMS in detail with appropriate diagram.",
+    "llm_same": true,
+    "llm_reason": "Different phrasing but asks for same architecture description with diagram",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q4a",
+    "id_b": "dbms_2024_may_Q3a",
+    "similarity": 0.977,
+    "text_a": "Consider the following employee database.\nEmployee (empname, street, city, date_of_joining)\nWorks (empname, company_name, salary)\nCompany (company_name, city)\n\nWrite SQL queries for the following statements:\n1. Modify the database so that 'John' now lives in 'Mumbai'.\n2. Find all employees who joined the month of October.\n3. Give all employees of 'ABC Corporation' a 10% raise.\n4. Find all employees who can earn more than average salary of all employees of their company\n5. List name of companies starting with letter \"A\"",
+    "text_b": "Consider the following employee database.\n\nEmployee (empname, street, city, date_of_joining)\nWorks (empname, company_name, salary)\nCompany (company_name, city)\nManages (empname, manager_name)\n\nWrite the SQL queries for each of the statements given below\na) Modify the database so that 'John' now lives in 'Mumbai'.\nb) Find all employees who joined in the month of October.\nc) Give all employees of 'ABC Corporation' a 10% raise.\nd) Find all employees in the database who live in the same cities as the companies for which they work\ne) Find all employees who earn more than average salary of all employees of their company.",
+    "llm_same": true,
+    "llm_reason": "Both list identical SQL tasks despite truncation",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q3a",
+    "id_b": "dbms_2024_may_Q2a",
+    "similarity": 0.965,
+    "text_a": "Draw EER Diagram for Hospital Management system and Map it to Relational Model",
+    "text_b": "Design an EER diagram for Hospital Management System. And map it into relational model. Assume Suitable data.",
+    "llm_same": true,
+    "llm_reason": "Same request to draw EER and map to relational model",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q1e",
+    "id_b": "dbms_2025_may_Q5b",
+    "similarity": 0.963,
+    "text_a": "Discuss conflict serializability with suitable example.",
+    "text_b": "Explain conflict serializability with suitable example.",
+    "llm_same": true,
+    "llm_reason": "Identical concept and example requirement",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q3b",
+    "id_b": "dbms_2023_may_Q3b",
+    "similarity": 0.96,
+    "text_a": "Explain the following Relational Algebra operations with suitable example.\n1) Project 2) Select\n3) Union 4) Rename\n5) Set difference",
+    "text_b": "Explain the following Relational Algebra operations with suitable example.\n1) Generalized Project\n2) Select\n3) Union\n4) Rename\n5) Natural Join",
+    "llm_same": false,
+    "llm_reason": "Different set of relational algebra operators",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q2b",
+    "id_b": "dbms_2024_december_Q6a",
+    "similarity": 0.955,
+    "text_a": "What is deadlock? Give deadlock prevention methods with suitable example",
+    "text_b": "What is deadlock? Give deadlock prevention and detection with suitable example",
+    "llm_same": false,
+    "llm_reason": "B adds deadlock detection, not just prevention",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q5a",
+    "id_b": "dbms_2025_may_Q2b",
+    "similarity": 0.944,
+    "text_a": "Define Normalization. Explain 1NF, 2NF, 3NF and BCNF with examples.",
+    "text_b": "What is Normalization. Explain 1 NF,2 NF,3NF with suitable example.",
+    "llm_same": false,
+    "llm_reason": "B omits BCNF, changing the scope",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q3b",
+    "id_b": "dbms_2024_december_Q2b",
+    "similarity": 0.939,
+    "text_a": "Explain the following Relational Algebra operations with suitable example.\n1) Project 2) Select\n3) Union 4) Rename\n5) Set difference",
+    "text_b": "Explain Relational Algebra-operators given below:\n1. Select\n2. Project\n3. Union\n4. Rename",
+    "llm_same": false,
+    "llm_reason": "B leaves out set‑difference operator",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q6b",
+    "id_b": "dbms_2024_december_Q1e",
+    "similarity": 0.932,
+    "text_a": "Log based recovery",
+    "text_b": "Explain Log based recovery.",
+    "llm_same": true,
+    "llm_reason": "Same topic phrased slightly differently",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q1c",
+    "id_b": "dbms_2024_may_Q1e",
+    "similarity": 0.93,
+    "text_a": "List and briefly explain SQL aggregate functions with suitable examples.",
+    "text_b": "Explain five aggregate functions of SQL with example?",
+    "llm_same": true,
+    "llm_reason": "Both ask for a list of aggregate functions with examples",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q2b",
+    "id_b": "dbms_2024_may_Q3b",
+    "similarity": 0.93,
+    "text_a": "Explain Relational Algebra-operators given below:\n1. Select\n2. Project\n3. Union\n4. Rename",
+    "text_b": "Explain following relational algebra operators with example\na) Selection operator\nb) Union operator\nc) Rename operator\nd) Cartesian product",
+    "llm_same": false,
+    "llm_reason": "B includes Cartesian product which A does not",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q6b",
+    "id_b": "dbms_2024_may_Q6a",
+    "similarity": 0.926,
+    "text_a": "Explain concept of Serializability along with Conflict Serializability and View Serializability",
+    "text_b": "Explain in detail with example of conflict and view serializability.",
+    "llm_same": true,
+    "llm_reason": "Both ask for explanation of conflict and view serializability with examples.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_may_Q6a",
+    "id_b": "dbms_2025_may_Q5b",
+    "similarity": 0.923,
+    "text_a": "Explain in detail with example of conflict and view serializability.",
+    "text_b": "Explain conflict serializability with suitable example.",
+    "llm_same": false,
+    "llm_reason": "B omits view serializability, so the scope differs.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q3b",
+    "id_b": "dbms_2024_december_Q2b",
+    "similarity": 0.921,
+    "text_a": "Explain the following Relational Algebra operations with suitable example.\n1) Generalized Project\n2) Select\n3) Union\n4) Rename\n5) Natural Join",
+    "text_b": "Explain Relational Algebra-operators given below:\n1. Select\n2. Project\n3. Union\n4. Rename",
+    "llm_same": false,
+    "llm_reason": "A includes generalized project and natural join which B does not.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q4b",
+    "id_b": "dbms_2025_may_Q2b",
+    "similarity": 0.92,
+    "text_a": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example.",
+    "text_b": "What is Normalization. Explain 1 NF,2 NF,3NF with suitable example.",
+    "llm_same": false,
+    "llm_reason": "B does not require BCNF, unlike A.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q4b",
+    "id_b": "dbms_2025_may_Q2b",
+    "similarity": 0.92,
+    "text_a": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example.",
+    "text_b": "What is Normalization. Explain 1 NF,2 NF,3NF with suitable example.",
+    "llm_same": false,
+    "llm_reason": "Same mismatch as pair 3 – BCNF missing in B.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q6b",
+    "id_b": "dbms_2024_may_Q6c",
+    "similarity": 0.919,
+    "text_a": "Log based recovery",
+    "text_b": "Write short note on Log based recovery mechanism",
+    "llm_same": true,
+    "llm_reason": "Both request a short description of log‑based recovery.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q5a",
+    "id_b": "dbms_2024_may_Q4b",
+    "similarity": 0.918,
+    "text_a": "Define Normalization. Explain 1NF, 2NF, 3NF and BCNF with examples.",
+    "text_b": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with examples.",
+    "llm_same": true,
+    "llm_reason": "Content is identical; wording of the introductory phrase differs only.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_may_Q4b",
+    "id_b": "dbms_2025_may_Q2b",
+    "similarity": 0.918,
+    "text_a": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with examples.",
+    "text_b": "What is Normalization. Explain 1 NF,2 NF,3NF with suitable example.",
+    "llm_same": false,
+    "llm_reason": "B lacks BCNF and frames the question differently.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q1e",
+    "id_b": "dbms_2024_december_Q1e",
+    "similarity": 0.917,
+    "text_a": "Discuss Log based recovery with an example.",
+    "text_b": "Explain Log based recovery.",
+    "llm_same": true,
+    "llm_reason": "Both ask for an explanation of log‑based recovery; an example is optional.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q4b",
+    "id_b": "dbms_2024_december_Q5a",
+    "similarity": 0.917,
+    "text_a": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example.",
+    "text_b": "Define Normalization. Explain 1NF, 2NF, 3NF and BCNF with examples.",
+    "llm_same": true,
+    "llm_reason": "Both ask for definition of normalization and explanation of 1NF‑BCNF with examples.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q4b",
+    "id_b": "dbms_2024_december_Q5a",
+    "similarity": 0.917,
+    "text_a": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example.",
+    "text_b": "Define Normalization. Explain 1NF, 2NF, 3NF and BCNF with examples.",
+    "llm_same": true,
+    "llm_reason": "Both cover normalization and 1NF‑BCNF; introductory wording differs only.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q2a",
+    "id_b": "dbms_2024_may_Q2b",
+    "similarity": 0.914,
+    "text_a": "Describe the overall architecture of DBMS with suitable diagram.",
+    "text_b": "Brief overall database architecture with suitable diagram.",
+    "llm_same": true,
+    "llm_reason": "Both request an overall DBMS/database architecture description with a diagram.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_may_Q1d",
+    "id_b": "dbms_2025_may_Q4a",
+    "similarity": 0.914,
+    "text_a": "Define Triggers. Write syntax and example of trigger.",
+    "text_b": "Define trigger. Explain syntax of trigger with suitable example.",
+    "llm_same": true,
+    "llm_reason": "Both define triggers and require syntax plus an example.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q3b",
+    "id_b": "dbms_2025_may_Q3b",
+    "similarity": 0.913,
+    "text_a": "Discuss types of Joins in sql with syntax and example.",
+    "text_b": "Explain types of joins with suitable example.",
+    "llm_same": true,
+    "llm_reason": "Both ask to explain/types of joins and provide examples; syntax requirement is minor.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q1e",
+    "id_b": "dbms_2024_may_Q6a",
+    "similarity": 0.913,
+    "text_a": "Discuss conflict serializability with suitable example.",
+    "text_b": "Explain in detail with example of conflict and view serializability.",
+    "llm_same": false,
+    "llm_reason": "B adds view serializability, expanding the scope beyond conflict serializability.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q6b",
+    "id_b": "dbms_2025_may_Q5b",
+    "similarity": 0.908,
+    "text_a": "Explain concept of Serializability along with Conflict Serializability and View Serializability",
+    "text_b": "Explain conflict serializability with suitable example.",
+    "llm_same": false,
+    "llm_reason": "A covers both conflict and view serializability; B only covers conflict serializability.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q1e",
+    "id_b": "dbms_2024_may_Q6c",
+    "similarity": 0.907,
+    "text_a": "Discuss Log based recovery with an example.",
+    "text_b": "Write short note on Log based recovery mechanism",
+    "llm_same": true,
+    "llm_reason": "Both deal with log‑based recovery and expect an explanatory note with an example.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q5b",
+    "id_b": "dbms_2025_may_Q5b",
+    "similarity": 0.907,
+    "text_a": "Give example of serial schedule and equivalent to serial schedule with respect to conflict serializability. Discuss conflict serializability with example",
+    "text_b": "Explain conflict serializability with suitable example.",
+    "llm_same": false,
+    "llm_reason": "A includes serial schedule example plus conflict discussion; B only asks about conflict serializability.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q6b",
+    "id_b": "dbms_2023_may_Q1e",
+    "similarity": 0.906,
+    "text_a": "Log based recovery",
+    "text_b": "Discuss Log based recovery with an example.",
+    "llm_same": false,
+    "llm_reason": "A is just a topic title, not a specific question; B asks for a discussion with example.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q5b",
+    "id_b": "dbms_2023_may_Q6c",
+    "similarity": 0.904,
+    "text_a": "Explain Lock based (2PL) concurrency control method with example",
+    "text_b": "2PL concurrency control protocol",
+    "llm_same": true,
+    "llm_reason": "Both request explanation of the 2PL (lock‑based) concurrency control method; example requirement is optional.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_may_Q3b",
+    "id_b": "dbms_2025_may_Q1c",
+    "similarity": 0.902,
+    "text_a": "Explain following relational algebra operators with example\na) Selection operator\nb) Union operator\nc) Rename operator\nd) Cartesian product",
+    "text_b": "Explain any five relational algebra operators with suitable example.",
+    "llm_same": true,
+    "llm_reason": "Both ask to explain relational algebra operators with examples, differing only in number listed.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q1b",
+    "id_b": "dbms_2024_may_Q1e",
+    "similarity": 0.9,
+    "text_a": "Explain aggregate functions with syntax and suitable example.",
+    "text_b": "Explain five aggregate functions of SQL with example?",
+    "llm_same": true,
+    "llm_reason": "Both require explanation of aggregate functions with examples; one specifies five, the other is general.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q1e",
+    "id_b": "dbms_2023_may_Q5b",
+    "similarity": 0.9,
+    "text_a": "Discuss conflict serializability with suitable example.",
+    "text_b": "Give example of serial schedule and equivalent to serial schedule with respect to conflict serializability. Discuss conflict serializability with example",
+    "llm_same": true,
+    "llm_reason": "Both focus on conflict serializability and request examples illustrating the concept.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q3b",
+    "id_b": "dbms_2024_may_Q3b",
+    "similarity": 0.899,
+    "text_a": "Explain the following Relational Algebra operations with suitable example.\n1) Project 2) Select\n3) Union 4) Rename\n5) Set difference",
+    "text_b": "Explain following relational algebra operators with example\na) Selection operator\nb) Union operator\nc) Rename operator\nd) Cartesian product",
+    "llm_same": false,
+    "llm_reason": "The sets of operators differ; one includes project and set difference, the other includes Cartesian product.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q2a",
+    "id_b": "dbms_2024_may_Q2b",
+    "similarity": 0.898,
+    "text_a": "Explain overall architecture of DBMS in detail with appropriate diagram.",
+    "text_b": "Brief overall database architecture with suitable diagram.",
+    "llm_same": true,
+    "llm_reason": "Both request an overall DBMS architecture diagram, differing only in level of detail.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q2b",
+    "id_b": "dbms_2025_may_Q1c",
+    "similarity": 0.896,
+    "text_a": "Explain Relational Algebra-operators given below:\n1. Select\n2. Project\n3. Union\n4. Rename",
+    "text_b": "Explain any five relational algebra operators with suitable example.",
+    "llm_same": false,
+    "llm_reason": "One limits to four specific operators, the other asks for any five, changing the required content.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q2b",
+    "id_b": "dbms_2023_may_Q2b",
+    "similarity": 0.896,
+    "text_a": "What is deadlock? Explain wait-die and wound-wait methods with suitable example.",
+    "text_b": "What is deadlock? Give deadlock prevention methods with suitable example",
+    "llm_same": false,
+    "llm_reason": "First asks about specific deadlock resolution methods (wait-die, wound-wait); second asks about prevention methods.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q1a",
+    "id_b": "dbms_2024_may_Q1a",
+    "similarity": 0.893,
+    "text_a": "Differentiate between Database Management System and File System.",
+    "text_b": "Compare File Processing System with Database Management system",
+    "llm_same": true,
+    "llm_reason": "Both compare/contrast DBMS with file processing systems.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q1e",
+    "id_b": "dbms_2024_may_Q6c",
+    "similarity": 0.892,
+    "text_a": "Explain Log based recovery.",
+    "text_b": "Write short note on Log based recovery mechanism",
+    "llm_same": true,
+    "llm_reason": "Both request an explanation or short note on log‑based recovery.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q2b",
+    "id_b": "dbms_2025_may_Q6b",
+    "similarity": 0.891,
+    "text_a": "What is deadlock? Explain wait-die and wound-wait methods with suitable example.",
+    "text_b": "Explain deadlock handling.",
+    "llm_same": false,
+    "llm_reason": "First focuses on wait-die and wound-wait; second is a general deadlock handling question.",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q1c",
+    "id_b": "dbms_2024_may_Q6b",
+    "similarity": 0.89,
+    "text_a": "Explain all types of integrity constraints with an example?",
+    "text_b": "Explain following Integrity constraints:\na) Key Constraints.\nb) Domain Constraints (Null & Default Constraints).\nc) Referential Constraints.\nd) Check Constraints.",
+    "llm_same": true,
+    "llm_reason": "Identical wording and sub‑questions",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q4b",
+    "id_b": "dbms_2024_may_Q6b",
+    "similarity": 0.89,
+    "text_a": "Explain all types of integrity constraints with an example?",
+    "text_b": "Explain following Integrity constraints:\na) Key Constraints.\nb) Domain Constraints (Null & Default Constraints).\nc) Referential Constraints.\nd) Check Constraints.",
+    "llm_same": true,
+    "llm_reason": "Identical wording and sub‑questions",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q1e",
+    "id_b": "dbms_2024_december_Q6b",
+    "similarity": 0.889,
+    "text_a": "Discuss conflict serializability with suitable example.",
+    "text_b": "Explain concept of Serializability along with Conflict Serializability and View Serializability",
+    "llm_same": false,
+    "llm_reason": "B requires additional view‑serializability content",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q1c",
+    "id_b": "dbms_2024_december_Q1b",
+    "similarity": 0.884,
+    "text_a": "List and briefly explain SQL aggregate functions with suitable examples.",
+    "text_b": "Explain aggregate functions with syntax and suitable example.",
+    "llm_same": true,
+    "llm_reason": "Both ask to explain aggregate functions with examples",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q2b",
+    "id_b": "dbms_2024_may_Q5b",
+    "similarity": 0.883,
+    "text_a": "What is deadlock? Give deadlock prevention methods with suitable example",
+    "text_b": "What is Deadlock. Explain wait-die and wound-wait methods with suitable example.",
+    "llm_same": true,
+    "llm_reason": "Both focus on deadlock prevention methods (wait‑die, wound‑wait)",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q3b",
+    "id_b": "dbms_2024_may_Q3b",
+    "similarity": 0.882,
+    "text_a": "Explain the following Relational Algebra operations with suitable example.\n1) Generalized Project\n2) Select\n3) Union\n4) Rename\n5) Natural Join",
+    "text_b": "Explain following relational algebra operators with example\na) Selection operator\nb) Union operator\nc) Rename operator\nd) Cartesian product",
+    "llm_same": false,
+    "llm_reason": "Different sets of relational‑algebra operators are requested",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q2b",
+    "id_b": "dbms_2025_may_Q6b",
+    "similarity": 0.878,
+    "text_a": "What is deadlock? Give deadlock prevention methods with suitable example",
+    "text_b": "Explain deadlock handling.",
+    "llm_same": false,
+    "llm_reason": "A asks for prevention methods, B asks for general handling",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_may_Q5b",
+    "id_b": "dbms_2025_may_Q6b",
+    "similarity": 0.878,
+    "text_a": "What is Deadlock. Explain wait-die and wound-wait methods with suitable example.",
+    "text_b": "Explain deadlock handling.",
+    "llm_same": false,
+    "llm_reason": "A is about specific prevention schemes, B about handling overall",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q6a",
+    "id_b": "dbms_2025_may_Q6b",
+    "similarity": 0.876,
+    "text_a": "What is deadlock? Give deadlock prevention and detection with suitable example",
+    "text_b": "Explain deadlock handling.",
+    "llm_same": false,
+    "llm_reason": "A includes prevention and detection, B is generic handling",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q3b",
+    "id_b": "dbms_2025_may_Q1c",
+    "similarity": 0.875,
+    "text_a": "Explain the following Relational Algebra operations with suitable example.\n1) Generalized Project\n2) Select\n3) Union\n4) Rename\n5) Natural Join",
+    "text_b": "Explain any five relational algebra operators with suitable example.",
+    "llm_same": true,
+    "llm_reason": "Both require explanation of any five relational‑algebra operators",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q2b",
+    "id_b": "dbms_2024_december_Q6a",
+    "similarity": 0.872,
+    "text_a": "What is deadlock? Explain wait-die and wound-wait methods with suitable example.",
+    "text_b": "What is deadlock? Give deadlock prevention and detection with suitable example",
+    "llm_same": false,
+    "llm_reason": "Different focus: wait-die/wound-wait vs prevention/detection",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q3b",
+    "id_b": "dbms_2025_may_Q1c",
+    "similarity": 0.867,
+    "text_a": "Explain the following Relational Algebra operations with suitable example.\n1) Project 2) Select\n3) Union 4) Rename\n5) Set difference",
+    "text_b": "Explain any five relational algebra operators with suitable example.",
+    "llm_same": true,
+    "llm_reason": "Both require explanation of relational algebra operators with examples",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q5a",
+    "id_b": "dbms_2024_may_Q5a",
+    "similarity": 0.862,
+    "text_a": "Describe ACID properties with examples",
+    "text_b": "Describe ACID properties with examples and explain state transition diagram of transaction.",
+    "llm_same": false,
+    "llm_reason": "B adds requirement to explain state transition diagram",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_december_Q5b",
+    "id_b": "dbms_2024_may_Q4a",
+    "similarity": 0.862,
+    "text_a": "Explain Lock based (2PL) concurrency control method with example",
+    "text_b": "Explain concurrency control and explain time Stamp based protocol of concurrency control.",
+    "llm_same": false,
+    "llm_reason": "Different concurrency control methods: 2PL vs timestamp protocol",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q5a",
+    "id_b": "dbms_2024_may_Q5a",
+    "similarity": 0.861,
+    "text_a": "Describe ACID properties with example.",
+    "text_b": "Describe ACID properties with examples and explain state transition diagram of transaction.",
+    "llm_same": false,
+    "llm_reason": "B includes state transition diagram, A does not",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q5b",
+    "id_b": "dbms_2024_december_Q6b",
+    "similarity": 0.858,
+    "text_a": "Give example of serial schedule and equivalent to serial schedule with respect to conflict serializability. Discuss conflict serializability with example",
+    "text_b": "Explain concept of Serializability along with Conflict Serializability and View Serializability",
+    "llm_same": false,
+    "llm_reason": "B asks about both conflict and view serializability, A only conflict",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2024_december_Q5b",
+    "id_b": "dbms_2025_may_Q6a",
+    "similarity": 0.857,
+    "text_a": "Write note on\ni) Log based protocol\nii) Timestamp-based protocols",
+    "text_b": "Write a note on Time stamp ordering protocol.",
+    "llm_same": false,
+    "llm_reason": "A covers log‑based and timestamp protocols, B only timestamp",
+    "approved": null
+  },
+  {
+    "id_a": "dbms_2023_may_Q5b",
+    "id_b": "dbms_2024_may_Q6a",
+    "similarity": 0.852,
+    "text_a": "Give example of serial schedule and equivalent to serial schedule with respect to conflict serializability. Discuss conflict serializability with example",
+    "text_b": "Explain in detail with example of conflict and view serializability.",
+    "llm_same": false,
+    "llm_reason": "B requires view serializability explanation, A does not",
+    "approved": null
+  }
+]

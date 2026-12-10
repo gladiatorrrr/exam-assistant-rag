@@ -1,0 +1,75 @@
+[
+  {
+    "q": 3,
+    "parts": [
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain the following Relational Algebra operations with suitable example.\n1) Generalized Project\n2) Select\n3) Union\n4) Rename\n5) Natural Join",
+        "cont": true
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write SQL queries for the given database\nBook(book_id, title, author, cost)\nStore(store_no, city, state, inventory_val)\nStock(store_no, book_id, quantity)\n\n(i) Modify the cost of DBMS books by 10%\n(ii) Find the total number of books in Mumbai stores.\n(iii) Find title of all books whose title contains the word 'System'\n(iv) Find title of the most expensive book\n(v) Add a new record in Book (Assume values as per requirement)"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example."
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Describe ACID properties with example."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Give example of serial schedule and equivalent to serial schedule with respect to conflict serializability. Discuss conflict serializability with example"
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "Write short note on the following (Any four)",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Conversion of Specialization to relational schema with suitable example"
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Types of attributes"
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "2PL concurrency control protocol"
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Triggers"
+      },
+      {
+        "p": "e",
+        "m": 5,
+        "t": "Lossless decomposition"
+      }
+    ]
+  }
+]

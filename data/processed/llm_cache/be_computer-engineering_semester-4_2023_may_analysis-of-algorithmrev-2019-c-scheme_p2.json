@@ -1,0 +1,41 @@
+[
+  {
+    "q": 5,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Find a minimum cost path from 3 to 2 in the given graph using dynamic programming. [Diagram: Directed graph with nodes 1, 2, 3, 4, 5. Edges: 1->3 (7), 1->5 (10), 3->5 (8), 3->4 (3), 4->5 (2), 4->2 (8), 5->2 (5)]"
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Write an algorithm to solve N Queens problem. Show its working for N = 4."
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "Attempt any two",
+    "total": 20,
+    "parts": [
+      {
+        "p": "A",
+        "m": null,
+        "t": "Explain naïve string matching algorithm with example."
+      },
+      {
+        "p": "B",
+        "m": null,
+        "t": "Explain 0/1 knapsack problem using dynamic programming."
+      },
+      {
+        "p": "C",
+        "m": null,
+        "t": "To Find MST of following graph using prim's and kruskal's Algorithm. [Diagram: Undirected graph with nodes 0, 1, 2, 3, 4, 5. Edges: 0-1 (3), 0-3 (6), 0-4 (1), 1-2 (3), 1-4 (5), 2-4 (6), 2-5 (6), 3-4 (5), 3-5 (2), 4-5 (4)]"
+      }
+    ]
+  }
+]

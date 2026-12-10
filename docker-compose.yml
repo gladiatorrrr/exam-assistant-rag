@@ -1,0 +1,23 @@
+# Postgres + pgvector for the MU exam assistant.
+# Start:  docker compose up -d      Stop:  docker compose down
+# Values like ${POSTGRES_USER} are read from the .env file in this folder.
+services:
+  db:
+    image: pgvector/pgvector:pg17          # official Postgres 17 with pgvector pre-installed
+    container_name: mu-rag-db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "${POSTGRES_PORT}:5432"            # your machine's 5433 -> the container's 5432
+    volumes:
+      - pgdata:/var/lib/postgresql/data    # data survives container restarts/removal
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  pgdata:

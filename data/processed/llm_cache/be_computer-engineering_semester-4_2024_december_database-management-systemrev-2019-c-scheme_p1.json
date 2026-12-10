@@ -1,0 +1,119 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR:",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Differentiate between Database Management System and File System."
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Explain aggregate functions with syntax and suitable example."
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "Explain type of functional dependency with suitable example."
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Describe types of Entities with example."
+      },
+      {
+        "p": "e",
+        "m": 5,
+        "t": "Explain Log based recovery."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain overall architecture of DBMS in detail with appropriate diagram."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain Relational Algebra-operators given below:\n1. Select\n2. Project\n3. Union\n4. Rename"
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Draw EER Diagram for Hospital Management system and Map it to Relational Model"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Discuss types of Joins in sql with syntax and example."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write SQL queries for given database.\nemployee (eno, ename, bdate, title, salary, dno)\ndepartment (dno, dname, mgrno)\nproject (pno, pname, budget, dno)\nworks (eno, pno, resp, hours)\n\n1) Find the project number and name for projects with a budget greater than 100,000.\n2) Find the employees (name only) in department 'D1' ordered by descending salary.\n3) Find all works records where hours worked is less than 10 and the responsibility is 'Manager'.\n4) Find name of employees that are ending with letter 's'.\n5) Find total number of employee.\n6) Write the query to in increase salary of the employees by 10%.\n7) Find Employee name with maximum salary."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain all types of integrity constraints with an example?"
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Define Normalization. Explain 1NF, 2NF, 3NF and BCNF with examples."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Write note on\ni) Log based protocol\nii) Timestamp-based protocols"
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "What is deadlock? Give deadlock prevention and detection with suitable example"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain concept of Serializability along with Conflict Serializability and View Serializability"
+      }
+    ]
+  }
+]

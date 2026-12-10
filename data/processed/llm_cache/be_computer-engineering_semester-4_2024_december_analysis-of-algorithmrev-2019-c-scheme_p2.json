@@ -1,0 +1,36 @@
+[
+  {
+    "q": 5,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Give a suitable algorithm to find minimum and maximum element in a list using divide and conquer approach. Explain the approach with an example (Consider a list having atleast 7 elements). Discuss the time complexity for all cases."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Give an algorithm to find Longest Common Subsequence between two sequences using Dynamic Programming. Also, find the LCS for the following strings: X = \"SAVANT\" Y = \"ADVENT\""
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Give an algorithm to solve the All-pairs shortest path problem using dynamic programming. What is its time complexity? Find the All-pairs shortest path for all the vertices for the following graph. [Diagram: Directed graph with vertices A, B, C, D, E. Edges: A->B (4), A->C (2), B->C (3), B->D (2), C->B (1), C->D (3), C->E (5), D->E (-5)]"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Give the Rabin-Karp Algorithm for string matching. Explain its working with a suitable example. List a few areas where String Matching Algorithms can be applied."
+      }
+    ]
+  }
+]

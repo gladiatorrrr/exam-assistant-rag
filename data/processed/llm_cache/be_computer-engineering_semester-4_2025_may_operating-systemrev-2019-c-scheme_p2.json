@@ -1,0 +1,63 @@
+[
+  {
+    "q": 4,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain Belady's Anomaly with an example and how to solve it. Calculate Hit Ratio and Miss Ratio for the page replacement policy of LRU's Counter implementation method and LRU's Stack implementation method for given reference string 7, 0, 1, 2, 3, 4, 2, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming three frame size for counter method and Five frame size for Stack method."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain Disk scheduling criteria with example"
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain steps for handling page fault in virtual memory."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain the Five state process model with two suspended state"
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "Write short notes on Following",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Multithreading Models"
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Resource Allocation Graph"
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "File Allocation Methods"
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Virtual Memory Paging Vs Virtual Memory Segmentation"
+      }
+    ]
+  }
+]

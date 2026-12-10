@@ -1,0 +1,522 @@
+[
+  {
+    "id_a": "os_2023_may_Q6b",
+    "id_b": "os_2024_december_Q2a",
+    "similarity": 0.993,
+    "text_a": "Suppose that a disk drive has 200 Cylinders, numbered 0 to 199. Queue = 98, 183, 41, 122, 14, 124, 65, 67. The drive is currently serving a request at cylinder 54 and the previous request was at cylinder 20.Find total number of head movements needed to satisfy the requests for the FCFS, SSTF and SCAN disk scheduling algorithm?",
+    "text_b": "Suppose that a disk drive has 1000 Cylinders, numbered 0 to 999. Queue = 123,874,692,475,105,376. The drive is currently serving a Request at cylinder 345 and the head is moving towards track 0. Find total number of head movements needed to satisfy the requests for the FCFS, SSTF and SCAN disk scheduling algorithm?",
+    "llm_same": true,
+    "llm_reason": "Same algorithms and calculations, only numeric values differ",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q2d",
+    "id_b": "os_2024_may_Q5b",
+    "similarity": 0.991,
+    "text_a": "What is the producer consumer problem? Provide solution to producer consumer problem using semaphores.",
+    "text_b": "What is Producer-consumer Problem? Provide the solution to the problem using Semaphores.",
+    "llm_same": true,
+    "llm_reason": "Identical wording and request",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q5b",
+    "id_b": "os_2025_may_Q5b",
+    "similarity": 0.991,
+    "text_a": "Explain Five state Process model with two suspended states",
+    "text_b": "Explain the Five state process model with two suspended state",
+    "llm_same": true,
+    "llm_reason": "Same concept, minor wording change",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4b_ii",
+    "id_b": "os_2024_december_Q5b",
+    "similarity": 0.99,
+    "text_a": "Explain File Allocation methods in detail.",
+    "text_b": "Explain file allocation methods in details.",
+    "llm_same": true,
+    "llm_reason": "Only minor wording/plural difference.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q3c",
+    "id_b": "os_2024_december_Q4a",
+    "similarity": 0.975,
+    "text_a": "Given five memory partition of 100 KB, 500 KB, 200 KB, 300 KB, and 600 KB (in order), how would the first-fit, best-fit and worst-fit algorithms place processes of P1=212 KB, P2=417 KB, P3=112 KB and P4=426 KB (in order)? Which algorithm makes the most efficient use of memory? Use fixed size Dynamic partitioning method.",
+    "text_b": "Given five memory partition of 100 KB, 500 KB, 200 KB, 300 KB, and 600 KB (in order), how would the first-fit, best-fit and worst-fit algorithms place processes of P1-212 KB, P2-417 KB, P3-112 KB and P4-426 KB (in order)? Which algorithm makes the most efficient use of memory?",
+    "llm_same": true,
+    "llm_reason": "Same memory‑allocation problem, only punctuation differs",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4b_i",
+    "id_b": "os_2023_december_Q4b",
+    "similarity": 0.968,
+    "text_a": "Describe Disk Scheduling algorithms with example",
+    "text_b": "Discuss in detail about Disk Scheduling Algorithms with an examples",
+    "llm_same": true,
+    "llm_reason": "Both request description of disk scheduling algorithms with examples.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q3b",
+    "id_b": "os_2025_may_Q2a",
+    "similarity": 0.967,
+    "text_a": "Explain how producer consumer problem can be solved using semaphore.",
+    "text_b": "Explain Producer Consumer Problem with solution using Semaphore",
+    "llm_same": true,
+    "llm_reason": "Same request for semaphore solution",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q3a",
+    "id_b": "os_2025_may_Q3a",
+    "similarity": 0.967,
+    "text_a": "Consider the following set of processes.\n| Process | Burst Time | Arrival Time |\n|---|---|---|\n| P1 | 10 | 0 |\n| P2 | 5 | 1 |\n| P3 | 2 | 2 |\n1. Draw Gantt chart for FCFS, SJF(Preemptive) and Round Robin (Quantum=2).\n2. Also calculate average waiting time and turnaround time for above scheduling algorithms.",
+    "text_b": "Draw a Gantt Chart and Calculate average waiting time and average turnaround time for FCFS, Pre-emptive Priority, SJF Pre-emptive and Round Robin algorithm (Time Quantum=2) for the following set of processes with arrival time (in milliseconds) and CPU burst time (in milliseconds).\n| Process | Arrival Time | Burst Time | Priority |\n|---|---|---|---|\n| P1 | 3 | 2 | 1 |\n| P2 | 1 | 1 | 2 |\n| P3 | 3 | 3 | 0 |\n| P4 | 4 | 5 | 3 |\n| P5 | 5 | 4 | 4 |",
+    "llm_same": false,
+    "llm_reason": "Different set of algorithms and different process data",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q2d",
+    "id_b": "os_2025_may_Q2a",
+    "similarity": 0.953,
+    "text_a": "What is the producer consumer problem? Provide solution to producer consumer problem using semaphores.",
+    "text_b": "Explain Producer Consumer Problem with solution using Semaphore",
+    "llm_same": true,
+    "llm_reason": "Duplicate of pair 1, same request",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q2a",
+    "id_b": "os_2025_may_Q2b",
+    "similarity": 0.949,
+    "text_a": "What are system calls? Explain different types of system calls with example.",
+    "text_b": "Explain one system call of each type of system calls with an example",
+    "llm_same": false,
+    "llm_reason": "One asks for all system call types, the other for one example of each",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_may_Q5b",
+    "id_b": "os_2025_may_Q2a",
+    "similarity": 0.947,
+    "text_a": "What is Producer-consumer Problem? Provide the solution to the problem using Semaphores.",
+    "text_b": "Explain Producer Consumer Problem with solution using Semaphore",
+    "llm_same": true,
+    "llm_reason": "Same problem and solution request",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q2d",
+    "id_b": "os_2023_may_Q3b",
+    "similarity": 0.947,
+    "text_a": "What is the producer consumer problem? Provide solution to producer consumer problem using semaphores.",
+    "text_b": "Explain how producer consumer problem can be solved using semaphore.",
+    "llm_same": true,
+    "llm_reason": "Same problem and solution request",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q2a",
+    "id_b": "os_2025_may_Q2a",
+    "similarity": 0.947,
+    "text_a": "Discuss Producer and Consumer problem with solution using Semaphore",
+    "text_b": "Explain Producer Consumer Problem with solution using Semaphore",
+    "llm_same": true,
+    "llm_reason": "Both ask to discuss/explain the Producer-Consumer problem with a semaphore solution.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q3b",
+    "id_b": "os_2024_may_Q5b",
+    "similarity": 0.944,
+    "text_a": "Explain how producer consumer problem can be solved using semaphore.",
+    "text_b": "What is Producer-consumer Problem? Provide the solution to the problem using Semaphores.",
+    "llm_same": false,
+    "llm_reason": "B requires a definition of the problem in addition to the solution, while A only asks for the solution.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4b_i",
+    "id_b": "os_2025_may_Q4b",
+    "similarity": 0.944,
+    "text_a": "Describe Disk Scheduling algorithms with example",
+    "text_b": "Explain Disk scheduling criteria with example",
+    "llm_same": false,
+    "llm_reason": "One asks for algorithms, the other for scheduling criteria – different concepts.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q2d",
+    "id_b": "os_2023_december_Q2a",
+    "similarity": 0.933,
+    "text_a": "What is the producer consumer problem? Provide solution to producer consumer problem using semaphores.",
+    "text_b": "Discuss Producer and Consumer problem with solution using Semaphore",
+    "llm_same": true,
+    "llm_reason": "Both request a description of the problem and a semaphore-based solution.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q3a",
+    "id_b": "os_2023_may_Q3a",
+    "similarity": 0.93,
+    "text_a": "Consider the following set of processes.\n\n| Process | Burst Time | Arrival Time | Priority |\n|---|---|---|---|\n| P1 | 0 | 4 | 2(L) |\n| P2 | 1 | 2 | 4 |\n| P3 | 2 | 3 | 6 |\n| P4 | 3 | 5 | 10 |\n| P5 | 4 | 1 | 8 |\n| P6 | 5 | 4 | 12 (H) |\n| P7 | 6 | 6 | 9 |\n\nNote Higher number is having higher priority.\n\n1. Draw Gantt chart for SJF-Preemptive Scheduling and Preemptive Priority scheduling.\n2. Calculate average waiting time, average turnaround time and average response time for the scheduling algorithms.",
+    "text_b": "Consider the following set of processes.\n| Process | Burst Time | Arrival Time |\n|---|---|---|\n| P1 | 10 | 0 |\n| P2 | 5 | 1 |\n| P3 | 2 | 2 |\n1. Draw Gantt chart for FCFS, SJF(Preemptive) and Round Robin (Quantum=2).\n2. Also calculate average waiting time and turnaround time for above scheduling algorithms.",
+    "llm_same": false,
+    "llm_reason": "Different sets of processes and scheduling algorithms; tasks are unrelated.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q2a",
+    "id_b": "os_2023_may_Q3b",
+    "similarity": 0.929,
+    "text_a": "Discuss Producer and Consumer problem with solution using Semaphore",
+    "text_b": "Explain how producer consumer problem can be solved using semaphore.",
+    "llm_same": true,
+    "llm_reason": "Both ask for the Producer-Consumer problem solution using semaphores; no definition required.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q1c",
+    "id_b": "os_2025_may_Q6b",
+    "similarity": 0.926,
+    "text_a": "Explain Resource Allocation Graph with an example",
+    "text_b": "Resource Allocation Graph",
+    "llm_same": false,
+    "llm_reason": "A asks for an explanation with an example, B only mentions the term without specifying depth.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q2a",
+    "id_b": "os_2024_may_Q5b",
+    "similarity": 0.924,
+    "text_a": "Discuss Producer and Consumer problem with solution using Semaphore",
+    "text_b": "What is Producer-consumer Problem? Provide the solution to the problem using Semaphores.",
+    "llm_same": false,
+    "llm_reason": "B includes a request for a definition of the problem, which A does not.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q4b",
+    "id_b": "os_2025_may_Q4b",
+    "similarity": 0.923,
+    "text_a": "Discuss in detail about Disk Scheduling Algorithms with an examples",
+    "text_b": "Explain Disk scheduling criteria with example",
+    "llm_same": false,
+    "llm_reason": "A focuses on algorithms, B on scheduling criteria; different concepts.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_december_Q3a",
+    "id_b": "os_2024_may_Q4b",
+    "similarity": 0.918,
+    "text_a": "Explain the term ‘Deadlock’ with an example. Explain the deadlock prevention techniques.",
+    "text_b": "What is a Deadlock? Explain various Deadlock Prevention Techniques.",
+    "llm_same": true,
+    "llm_reason": "Both require definition of deadlock, an example, and prevention techniques.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_december_Q5a",
+    "id_b": "os_2024_may_Q5a",
+    "similarity": 0.916,
+    "text_a": "With a diagram, explain the three schedulers used in process management.",
+    "text_b": "Explain the three types of schedulers with a proper diagram illustrating connection within them.",
+    "llm_same": true,
+    "llm_reason": "Both ask for explanation of the three scheduler types with a diagram.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4a_i",
+    "id_b": "os_2024_december_Q1e",
+    "similarity": 0.914,
+    "text_a": "Draw and Explain five state process model.",
+    "text_b": "Explain Five state Process transition diagram.",
+    "llm_same": true,
+    "llm_reason": "Both concern the five‑state process model/transition diagram.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q3a",
+    "id_b": "os_2025_may_Q3a",
+    "similarity": 0.913,
+    "text_a": "Consider the following set of processes.\n\n| Process | Burst Time | Arrival Time | Priority |\n|---|---|---|---|\n| P1 | 0 | 4 | 2(L) |\n| P2 | 1 | 2 | 4 |\n| P3 | 2 | 3 | 6 |\n| P4 | 3 | 5 | 10 |\n| P5 | 4 | 1 | 8 |\n| P6 | 5 | 4 | 12 (H) |\n| P7 | 6 | 6 | 9 |\n\nNote Higher number is having higher priority.\n\n1. Draw Gantt chart for SJF-Preemptive Scheduling and Preemptive Priority scheduling.\n2. Calculate average waiting time, average turnaround time and average response time for the scheduling algorithms.",
+    "text_b": "Draw a Gantt Chart and Calculate average waiting time and average turnaround time for FCFS, Pre-emptive Priority, SJF Pre-emptive and Round Robin algorithm (Time Quantum=2) for the following set of processes with arrival time (in milliseconds) and CPU burst time (in milliseconds).\n| Process | Arrival Time | Burst Time | Priority |\n|---|---|---|---|\n| P1 | 3 | 2 | 1 |\n| P2 | 1 | 1 | 2 |\n| P3 | 3 | 3 | 0 |\n| P4 | 4 | 5 | 3 |\n| P5 | 5 | 4 | 4 |",
+    "llm_same": true,
+    "llm_reason": "Both require Gantt charts and timing calculations for scheduling algorithms",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4b_ii",
+    "id_b": "os_2025_may_Q6c",
+    "similarity": 0.911,
+    "text_a": "Explain File Allocation methods in detail.",
+    "text_b": "File Allocation Methods",
+    "llm_same": true,
+    "llm_reason": "Essentially the same topic: explain file allocation methods.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_december_Q5b",
+    "id_b": "os_2025_may_Q6c",
+    "similarity": 0.909,
+    "text_a": "Explain file allocation methods in details.",
+    "text_b": "File Allocation Methods",
+    "llm_same": true,
+    "llm_reason": "Both ask for explanation of file allocation methods",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q2b",
+    "id_b": "os_2024_may_Q4b",
+    "similarity": 0.909,
+    "text_a": "Explain Deadlock and how to prevent it?",
+    "text_b": "What is a Deadlock? Explain various Deadlock Prevention Techniques.",
+    "llm_same": true,
+    "llm_reason": "Both cover deadlock definition and prevention techniques",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_december_Q1e",
+    "id_b": "os_2024_may_Q3a",
+    "similarity": 0.908,
+    "text_a": "Explain Five state Process transition diagram.",
+    "text_b": "What is a process? Draw and Explain Process State Transition Diagram with six states.",
+    "llm_same": false,
+    "llm_reason": "One specifies five-state diagram, the other six-state diagram",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4a_i",
+    "id_b": "os_2024_may_Q3a",
+    "similarity": 0.901,
+    "text_a": "Draw and Explain five state process model.",
+    "text_b": "What is a process? Draw and Explain Process State Transition Diagram with six states.",
+    "llm_same": false,
+    "llm_reason": "Second question adds definition of process and uses a six‑state diagram.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q3a",
+    "id_b": "os_2023_may_Q4a",
+    "similarity": 0.898,
+    "text_a": "What is the role of PCB? Explain the structure of PCB with its disadvantages.",
+    "text_b": "Explain the role of PCB.",
+    "llm_same": true,
+    "llm_reason": "Both focus on the role of the PCB (structure details are optional)",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q2e",
+    "id_b": "os_2024_may_Q2b",
+    "similarity": 0.889,
+    "text_a": "Give details of file organization types.",
+    "text_b": "Explain different File Organization Methods.",
+    "llm_same": true,
+    "llm_reason": "Both request explanation of file organization types/methods",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q1e",
+    "id_b": "os_2023_may_Q1e",
+    "similarity": 0.88,
+    "text_a": "Discuss File access methods",
+    "text_b": "Give different file access methods.",
+    "llm_same": true,
+    "llm_reason": "Both ask for description of file access methods",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q1.8",
+    "id_b": "os_2024_may_Q1c",
+    "similarity": 0.878,
+    "text_a": "Which technique is used to overcome external fragmentation when Dynamic Partitioning is used during the process to memory allocation?\nOption A: Polling\nOption B: Page fault\nOption C: Context switch\nOption D: Compaction",
+    "text_b": "What is External Fragmentation in Memory Management System? Explain with an example.",
+    "llm_same": false,
+    "llm_reason": "One asks for a technique to solve external fragmentation, the other asks what it is",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_december_Q5b",
+    "id_b": "os_2024_may_Q2b",
+    "similarity": 0.877,
+    "text_a": "Explain file allocation methods in details.",
+    "text_b": "Explain different File Organization Methods.",
+    "llm_same": false,
+    "llm_reason": "One is about file allocation, the other about file organization",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q3b",
+    "id_b": "os_2024_may_Q4b",
+    "similarity": 0.874,
+    "text_a": "Explain Deadlock Avoidance algorithms with example.",
+    "text_b": "What is a Deadlock? Explain various Deadlock Prevention Techniques.",
+    "llm_same": false,
+    "llm_reason": "One covers deadlock avoidance, the other deadlock prevention",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4a_i",
+    "id_b": "os_2025_may_Q5b",
+    "similarity": 0.874,
+    "text_a": "Draw and Explain five state process model.",
+    "text_b": "Explain the Five state process model with two suspended state",
+    "llm_same": true,
+    "llm_reason": "Both address the five‑state process model; extra suspended state is an extension of the same topic.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4a_ii",
+    "id_b": "os_2024_may_Q6b",
+    "similarity": 0.872,
+    "text_a": "Explain with the help of a diagram how the system call will be generated?",
+    "text_b": "With the help of a diagram and an example, explain how a System Call works in an OS.",
+    "llm_same": true,
+    "llm_reason": "Both ask for a diagrammatic explanation of how a system call works.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4b_ii",
+    "id_b": "os_2024_may_Q2b",
+    "similarity": 0.87,
+    "text_a": "Explain File Allocation methods in detail.",
+    "text_b": "Explain different File Organization Methods.",
+    "llm_same": false,
+    "llm_reason": "File allocation vs file organization are distinct concepts.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_may_Q3b",
+    "id_b": "os_2025_may_Q4a",
+    "similarity": 0.869,
+    "text_a": "Calculate the Hit and Miss Ratio for the following string using LRU technique. Compare the results for frame size 3 and 4 in terms of “number of hits” Page String : 2, 0, 3, 4, 2, 3, 2, 7, 2, 0, 7, 5, 0, 7, 5",
+    "text_b": "Explain Belady's Anomaly with an example and how to solve it. Calculate Hit Ratio and Miss Ratio for the page replacement policy of LRU's Counter implementation method and LRU's Stack implementation method for given reference string 7, 0, 1, 2, 3, 4, 2, 0, 3, 2, 1, 2, 0, 1, 7, 0, 1. Assuming three frame size for counter method and Five frame size for Stack method.",
+    "llm_same": false,
+    "llm_reason": "Different tasks: one asks LRU hit/miss ratio comparison, the other adds Belady's anomaly and different methods",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q1d",
+    "id_b": "os_2024_may_Q1c",
+    "similarity": 0.869,
+    "text_a": "Explain external fragmentation with example.",
+    "text_b": "What is External Fragmentation in Memory Management System? Explain with an example.",
+    "llm_same": true,
+    "llm_reason": "Both ask for definition and example of external fragmentation",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_may_Q1b",
+    "id_b": "os_2025_may_Q4b",
+    "similarity": 0.868,
+    "text_a": "Explain the CPU Scheduling Criteria",
+    "text_b": "Explain Disk scheduling criteria with example",
+    "llm_same": false,
+    "llm_reason": "One concerns CPU scheduling criteria, the other disk scheduling criteria",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q1b",
+    "id_b": "os_2024_may_Q1e",
+    "similarity": 0.868,
+    "text_a": "What is the critical section problem? Mention three conditions that must be satisfied by its solution.",
+    "text_b": "Explain the Critical Section problem.",
+    "llm_same": true,
+    "llm_reason": "Both request explanation of the critical section problem",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q5a",
+    "id_b": "os_2025_may_Q3b",
+    "similarity": 0.865,
+    "text_a": "How can Resource Allocation Graph be used to detect deadlock in the system?",
+    "text_b": "Consider the following snapshot of a system.\nAllocation\n| Processes | A | B | C |\n|---|---|---|---|\n| P0 | 0 | 1 | 0 |\n| P1 | 2 | 0 | 0 |\n| P2 | 3 | 0 | 3 |\n| P3 | 2 | 1 | 1 |\n| P4 | 0 | 0 | 2 |\nRequest\n| | A | B | C |\n|---|---|---|\n| P0 | 0 | 0 | 0 |\n| P1 | 2 | 0 | 2 |\n| P2 | 1 | 0 | 0 |\n| P3 | 0 | 0 | 2 |\n| P4 | 0 | 0 | 2 |\nAvailable\n| A | B | C |\n|---|---|---|\n| 0 | 0 | 0 |\nAnswer the following questions using the Deadlock Detection algorithm:\ni. Check if the system is in a safe state? If Yes find out safe sequence state [5]\nii. If a request from process P2 arrives for (0,0,1), can the request be granted immediately? [3]\niii. Determine the total instances of each type of resource. [2]",
+    "llm_same": false,
+    "llm_reason": "First asks about using RAG to detect deadlock, second provides a specific snapshot and asks to analyze it",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q2b",
+    "id_b": "os_2023_december_Q6a",
+    "similarity": 0.864,
+    "text_a": "What is the need of thread? Describe any four advantages of multithreading model.",
+    "text_b": "Concept of Multithreading",
+    "llm_same": false,
+    "llm_reason": "A asks for need and advantages of threads, B only mentions the concept of multithreading",
+    "approved": null
+  },
+  {
+    "id_a": "os_2022_may_Q4a_i",
+    "id_b": "os_2023_december_Q5b",
+    "similarity": 0.862,
+    "text_a": "Draw and Explain five state process model.",
+    "text_b": "Explain Five state Process model with two suspended states",
+    "llm_same": true,
+    "llm_reason": "Both refer to the five‑state process model, with the second adding suspended states.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_may_Q6b",
+    "id_b": "os_2025_may_Q2b",
+    "similarity": 0.861,
+    "text_a": "With the help of a diagram and an example, explain how a System Call works in an OS.",
+    "text_b": "Explain one system call of each type of system calls with an example",
+    "llm_same": false,
+    "llm_reason": "A wants a diagrammatic explanation of how a system call works, B asks for examples of one system call of each type",
+    "approved": null
+  },
+  {
+    "id_a": "os_2024_december_Q6c",
+    "id_b": "os_2025_may_Q6d",
+    "similarity": 0.86,
+    "text_a": "Paging and Segmentation",
+    "text_b": "Virtual Memory Paging Vs Virtual Memory Segmentation",
+    "llm_same": true,
+    "llm_reason": "Both compare/describe paging and segmentation in virtual memory",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q3b",
+    "id_b": "os_2024_december_Q3a",
+    "similarity": 0.856,
+    "text_a": "Explain Deadlock Avoidance algorithms with example.",
+    "text_b": "Explain the term ‘Deadlock’ with an example. Explain the deadlock prevention techniques.",
+    "llm_same": false,
+    "llm_reason": "A focuses on deadlock avoidance algorithms, B on definition of deadlock and prevention techniques",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q3b",
+    "id_b": "os_2023_may_Q2b",
+    "similarity": 0.856,
+    "text_a": "Explain Deadlock Avoidance algorithms with example.",
+    "text_b": "Explain Deadlock and how to prevent it?",
+    "llm_same": false,
+    "llm_reason": "A focuses on avoidance algorithms; B asks about deadlock generally and prevention, which includes broader concepts.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_may_Q2a",
+    "id_b": "os_2024_may_Q6b",
+    "similarity": 0.855,
+    "text_a": "What are system calls? Explain different types of system calls with example.",
+    "text_b": "With the help of a diagram and an example, explain how a System Call works in an OS.",
+    "llm_same": false,
+    "llm_reason": "A requests types of system calls; B wants a diagrammatic explanation of the call mechanism—different emphases.",
+    "approved": null
+  },
+  {
+    "id_a": "os_2023_december_Q6a",
+    "id_b": "os_2025_may_Q6a",
+    "similarity": 0.85,
+    "text_a": "Concept of Multithreading",
+    "text_b": "Multithreading Models",
+    "llm_same": true,
+    "llm_reason": "Both require explaining multithreading; models are a core part of the concept, so answers would largely overlap.",
+    "approved": null
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR (Draw neat diagram if applicable)",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Differentiate between a Process and a Thread."
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Explain the CPU Scheduling Criteria"
+      },
+      {
+        "p": "c",
+        "m": null,
+        "t": "What is External Fragmentation in Memory Management System? Explain with an example."
+      },
+      {
+        "p": "d",
+        "m": null,
+        "t": "Explain Disk Organization within the OS."
+      },
+      {
+        "p": "e",
+        "m": null,
+        "t": "Explain the Critical Section problem."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Suppose the following disk request sequence for a disk with 200 tracks is given as: 100, 150, 20, 180, 30, 70, 190, 50, 120. Assume that initial head position of the R/W head is on track 80. Count the difference in the distance that will be traversed by the head when SSTF algorithm is used as compared to the SCAN algorithm, assuming that SCAN moves towards 200 when it starts the execution."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain different File Organization Methods."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "What is a process? Draw and Explain Process State Transition Diagram with six states."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Calculate the Hit and Miss Ratio for the following string using LRU technique. Compare the results for frame size 3 and 4 in terms of “number of hits” Page String : 2, 0, 3, 4, 2, 3, 2, 7, 2, 0, 7, 5, 0, 7, 5"
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain ULT and KLT. Explain the differences between the two."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "What is a Deadlock? Explain various Deadlock Prevention Techniques."
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain the three types of schedulers with a proper diagram illustrating connection within them."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "What is Producer-consumer Problem? Provide the solution to the problem using Semaphores."
+      }
+    ]
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Compare File Processing System with Database Management system"
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "| T1 | T2 |\n|---|---|\n| read(A) | |\n| A := A - 50 | read(A) |\n| | temp := A * 0.1 |\n| | A := A - temp |\n| | write(A) |\n| | read(B) |\n| write(A) | |\n| read(B) | |\n| B := B + 50 | |\n| write(B) | |\n| commit | |\n| | B := B + temp |\n| | write(B) |\n| | commit |\n\nDraw the precedence graph for above schedule?"
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "Define with an example different type of Entities in ER diagram"
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Define Triggers. Write syntax and example of trigger."
+      },
+      {
+        "p": "e",
+        "m": 5,
+        "t": "Explain five aggregate functions of SQL with example?"
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Design an EER diagram for Hospital Management System. And map it into relational model. Assume Suitable data."
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Brief overall database architecture with suitable diagram."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Consider the following employee database.\n\nEmployee (empname, street, city, date_of_joining)\nWorks (empname, company_name, salary)\nCompany (company_name, city)\nManages (empname, manager_name)\n\nWrite the SQL queries for each of the statements given below"
+      }
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR (Draw neat diagrams if applicable)",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Explain the term ‘Busy Waiting’. Give solution to this problem using Semaphore."
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Explain the Process Control Block."
+      },
+      {
+        "p": "c",
+        "m": null,
+        "t": "Explain how the Resource Allocation Graph (RAG) and Wait For Graph (WFG) are used to determine presence of a deadlock."
+      },
+      {
+        "p": "d",
+        "m": null,
+        "t": "Differentiate between User Level Thread and Kernel level Thread."
+      },
+      {
+        "p": "e",
+        "m": null,
+        "t": "Explain Five state Process transition diagram."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Suppose that a disk drive has 1000 Cylinders, numbered 0 to 999. Queue = 123,874,692,475,105,376. The drive is currently serving a Request at cylinder 345 and the head is moving towards track 0. Find total number of head movements needed to satisfy the requests for the FCFS, SSTF and SCAN disk scheduling algorithm?"
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Discuss various process scheduling criteria."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Explain the term ‘Deadlock’ with an example. Explain the deadlock prevention techniques."
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "What is “Critical Region”? Explain the Peterson’s Algorithm as a solution to the same."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Given five memory partition of 100 KB, 500 KB, 200 KB, 300 KB, and 600 KB (in order), how would the first-fit, best-fit and worst-fit algorithms place processes of P1-212 KB, P2-417 KB, P3-112 KB and P4-426 KB (in order)? Which algorithm makes the most efficient use of memory?"
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Explain Dining Philosophers Problem with solution using Semaphore."
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": 10,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "With a diagram, explain the three schedulers used in process management."
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Explain file allocation methods in details."
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "Write Short notes on (Any Two)",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "LRU as a page replacement policy"
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "Functions of OS"
+      },
+      {
+        "p": "c",
+        "m": null,
+        "t": "Paging and Segmentation"
+      }
+    ]
+  }
+]

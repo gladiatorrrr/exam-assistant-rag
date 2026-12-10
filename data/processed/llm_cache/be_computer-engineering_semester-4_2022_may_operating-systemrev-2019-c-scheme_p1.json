@@ -1,0 +1,34 @@
+[
+  {
+    "q": 1,
+    "instruction": "Choose the correct option for following questions. All the Questions are compulsory and carry equal marks.",
+    "total": null,
+    "parts": [
+      {
+        "p": "1",
+        "m": null,
+        "t": "When a computational speed and resource sharing is required and implemented through various full computer systems in a network, what OS should be chosen?\nOption A: Real-time OS\nOption B: Distributed OS\nOption C: Embedded OS\nOption D: Batch OS"
+      },
+      {
+        "p": "2",
+        "m": null,
+        "t": "Core of operating system is\nOption A: Shell\nOption B: Kernel\nOption C: Commands\nOption D: Script"
+      },
+      {
+        "p": "3",
+        "m": null,
+        "t": "Which of the following state transition is not possible?\nOption A: Blocked to running\nOption B: Ready to running\nOption C: Running to blocked\nOption D: Blocked to ready"
+      },
+      {
+        "p": "4",
+        "m": null,
+        "t": "Degree of multiprogramming is characteristic of\nOption A: Long Term Scheduler\nOption B: Short Term Scheduler\nOption C: Medium Term Scheduler\nOption D: Dispatcher"
+      },
+      {
+        "p": "5",
+        "m": null,
+        "t": "The situation where more than one processes access and update the same data concurrently and the result depends on the sequence of execution in which it takes place is known as\nOption A: Critical section"
+      }
+    ]
+  }
+]

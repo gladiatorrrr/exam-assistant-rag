@@ -1,0 +1,68 @@
+[
+  {
+    "q": 4,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Consider the following employee database.\nEmployee (empname, street, city, date_of_joining)\nWorks (empname, company_name, salary)\nCompany (company_name, city)\n\nWrite SQL queries for the following statements:\n1. Modify the database so that 'John' now lives in 'Mumbai'.\n2. Find all employees who joined the month of October.\n3. Give all employees of 'ABC Corporation' a 10% raise.\n4. Find all employees who can earn more than average salary of all employees of their company\n5. List name of companies starting with letter \"A\""
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with example."
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Describe ACID properties with examples"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain Lock based (2PL) concurrency control method with example"
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "Write short note on the following (Any four)",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Conversion of Specialization to relational schema with suitable example"
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Log based recovery"
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "Role of DBA"
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Triggers"
+      },
+      {
+        "p": "e",
+        "m": 5,
+        "t": "Types of attributes"
+      }
+    ]
+  }
+]

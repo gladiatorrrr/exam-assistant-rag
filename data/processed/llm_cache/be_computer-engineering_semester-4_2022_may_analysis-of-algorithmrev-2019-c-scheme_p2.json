@@ -1,0 +1,34 @@
+[
+  {
+    "q": 1,
+    "instruction": "Choose the correct option for following questions. All the Questions are compulsory and carry equal marks",
+    "total": 20,
+    "parts": [
+      {
+        "p": "5",
+        "m": null,
+        "t": "[Diagram: A graph with 6 nodes. Edges and weights: top-left to top-right (7), top-right to right (7), right to bottom-right (10), bottom-right to bottom-left (2), bottom-left to left (6), left to top-left (2), left to bottom-right (4), top-right to bottom-right (4).] What is the weight of the minimum spanning tree using the Kruskal's algorithm?\nOption A: 24\nOption B: 23\nOption C: 15\nOption D: 19"
+      },
+      {
+        "p": "6",
+        "m": null,
+        "t": "Bellman Ford algorithm is used to find out single source shortest path for negative edge weights. Bellman Ford algorithm uses which of the following strategy?\nOption A: Greedy method\nOption B: Dynamic Programming\nOption C: Backtracking\nOption D: Divide and Conquer"
+      },
+      {
+        "p": "7",
+        "m": null,
+        "t": "The optimal solution for 4-queens problem is\nOption A: (2,3,1,4)\nOption B: (1,3,2,4)\nOption C: (3,1,2,4)\nOption D: (2,4,1,3)"
+      },
+      {
+        "p": "8",
+        "m": null,
+        "t": "Consider the following code snippet:\nBounding function(k,l) {\nfor(j=1 to k-1)\n{\nif ((x[j]-i) ==abs(j-k))) return false;\n} return true }\nThe above code represents the bounding function for which of the following algorithm?\nOption A: Subset sum problem using backtracking\nOption B: n-queens using backtracking\nOption C: Graph coloring using backtracking\nOption D: Subset sum using branch and bound"
+      },
+      {
+        "p": "9",
+        "m": null,
+        "t": "What do you mean by chromatic number?\nOption A: The minimum number of colors needed to color all the vertices optimally in a Graph"
+      }
+    ]
+  }
+]

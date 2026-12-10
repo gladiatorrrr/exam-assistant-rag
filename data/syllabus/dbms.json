@@ -1,0 +1,31 @@
+{
+  "subject": "dbms",
+  "course": "CSC403 Database Management System (Rev-2019 C-scheme, Sem 4) - DRAFT, verify against official syllabus",
+  "modules": {
+    "M1 Introduction to Database Concepts": [
+      "DBMS vs File System", "Characteristics of DBMS", "Database Users and DBA",
+      "Three Schema Architecture", "Data Independence", "DBMS System Architecture", "Data Models"
+    ],
+    "M2 Entity-Relationship Data Model": [
+      "ER Model Basics", "Types of Attributes", "Types of Entities", "Relationships and Cardinality",
+      "Keys", "Extended ER (Specialization, Generalization, Aggregation)", "ER/EER Diagram Design"
+    ],
+    "M3 Relational Model and Relational Algebra": [
+      "Relational Model Concepts", "Integrity Constraints", "Mapping ER/EER to Relational Schema",
+      "Relational Algebra Operators"
+    ],
+    "M4 Structured Query Language (SQL)": [
+      "DDL, DML, DCL, TCL Commands", "SQL Queries", "Joins", "Aggregate Functions and Grouping",
+      "Nested Queries", "Views", "Triggers", "Integrity Constraints in SQL", "Security and Authorization"
+    ],
+    "M5 Relational Database Design": [
+      "Pitfalls and Need for Normalization", "Functional Dependencies", "Normal Forms (1NF, 2NF, 3NF, BCNF)",
+      "Decomposition (Lossless, Dependency Preserving)"
+    ],
+    "M6 Transactions, Concurrency Control and Recovery": [
+      "Transaction Concept and ACID", "Transaction States", "Schedules and Serializability",
+      "Lock-based Protocols (2PL)", "Timestamp-based Protocols", "Deadlock Handling",
+      "Log-based Recovery", "Checkpoints and Shadow Paging"
+    ]
+  }
+}

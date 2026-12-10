@@ -1,0 +1,29 @@
+{
+  "subject": "aoa",
+  "course": "CSC402 Analysis of Algorithm (Rev-2019 C-scheme, Sem 4) - DRAFT, verify against official syllabus",
+  "modules": {
+    "M1 Introduction": [
+      "Asymptotic Notations", "Performance Analysis and Complexity", "Recurrences (Substitution, Recursion Tree, Master Method)",
+      "Insertion Sort and Selection Sort", "P, NP, NP-Hard, NP-Complete"
+    ],
+    "M2 Divide and Conquer": [
+      "Divide and Conquer Strategy", "Merge Sort", "Quick Sort", "Binary Search", "Finding Minimum and Maximum"
+    ],
+    "M3 Greedy Method": [
+      "Greedy Strategy", "Single Source Shortest Path (Dijkstra)", "Fractional Knapsack",
+      "Job Sequencing with Deadlines", "Minimum Spanning Tree (Prim, Kruskal)"
+    ],
+    "M4 Dynamic Programming": [
+      "Dynamic Programming Strategy", "Multistage Graphs", "Single Source Shortest Path (Bellman-Ford)",
+      "All Pairs Shortest Path (Floyd-Warshall)", "0/1 Knapsack", "Assembly Line Scheduling",
+      "Longest Common Subsequence", "Travelling Salesman Problem"
+    ],
+    "M5 Backtracking and Branch and Bound": [
+      "Backtracking Strategy", "N-Queens Problem", "Sum of Subsets", "Graph Coloring",
+      "Branch and Bound Strategy", "15-Puzzle Problem", "Travelling Salesman (Branch and Bound)"
+    ],
+    "M6 String Matching Algorithms": [
+      "Naive String Matching", "Rabin-Karp", "Knuth-Morris-Pratt (KMP)"
+    ]
+  }
+}

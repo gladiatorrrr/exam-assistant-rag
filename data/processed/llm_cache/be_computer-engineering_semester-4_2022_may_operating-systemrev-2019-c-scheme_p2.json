@@ -1,0 +1,62 @@
+[
+  {
+    "q": 1,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "5",
+        "m": null,
+        "t": "The situation where more than one processes access and update the same data concurrently and the result depends on the sequence of execution in which it takes place is known as\nOption A: Critical section\nOption B: Deadlock\nOption C: Non-critical section\nOption D: Race condition",
+        "cont": true
+      },
+      {
+        "p": "6",
+        "m": null,
+        "t": "Which algorithm requires that the system must have some additional a priori information available about resources?\nOption A: Deadlock prevention\nOption B: Deadlock recovery\nOption C: Deadlock avoidance\nOption D: Deadlock allocation"
+      },
+      {
+        "p": "7",
+        "m": null,
+        "t": "Which Page replacement algorithm suffers from Belady's Anomaly?\nOption A: LRU\nOption B: FIFO\nOption C: Optimal\nOption D: None of the Above"
+      },
+      {
+        "p": "8",
+        "m": null,
+        "t": "Which technique is used to overcome external fragmentation when Dynamic Partitioning is used during the process to memory allocation?\nOption A: Polling\nOption B: Page fault\nOption C: Context switch\nOption D: Compaction"
+      },
+      {
+        "p": "9",
+        "m": null,
+        "t": "Which one is not a file attribute?\nOption A: Time, date, and user identification\nOption B: Name\nOption C: Truncate\nOption D: Protection or Permission"
+      },
+      {
+        "p": "10",
+        "m": null,
+        "t": "In __________ algorithm, the disk head moves from one end to the other, servicing requests along the way, when the head reaches the other end, it immediately returns to the beginning of the disk without servicing any requests on the return trip.\nOption A: LOOK\nOption B: C-LOOK\nOption C: C-SCAN\nOption D: SCAN"
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "Solve any Four out of Six",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 5,
+        "t": "Describe microkernel operating system structure."
+      },
+      {
+        "p": "B",
+        "m": 5,
+        "t": "What is the need of thread? Describe any four advantages of multithreading model."
+      },
+      {
+        "p": "C",
+        "m": 5,
+        "t": "How to solve busy waiting problem?"
+      }
+    ]
+  }
+]

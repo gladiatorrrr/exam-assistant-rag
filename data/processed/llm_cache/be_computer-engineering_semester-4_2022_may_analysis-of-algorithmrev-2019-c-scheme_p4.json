@@ -1,0 +1,15 @@
+[
+  {
+    "q": 4,
+    "instruction": "Solve any Two Questions out of Three",
+    "total": 20,
+    "parts": [
+      {
+        "p": "C",
+        "m": 10,
+        "t": "Write algorithm for 0/1 knapsack problem using dynamic programming. Also solve the following example.\nN=4, M=21 (p1,p2,p3,p4)=(2,5,8,1),(w1,w2,w3,w4)=(10,15,6,9).",
+        "cont": true
+      }
+    ]
+  }
+]

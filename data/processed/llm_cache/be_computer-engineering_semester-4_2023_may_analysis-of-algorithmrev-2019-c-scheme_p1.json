@@ -1,0 +1,85 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any four",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 5,
+        "t": "Describe the relationship along P, NP, NP-hard, NP-complete?"
+      },
+      {
+        "p": "B",
+        "m": 5,
+        "t": "What is the difference between divide and conquer approach and dynamic programming?"
+      },
+      {
+        "p": "C",
+        "m": 5,
+        "t": "Explain Multistage graph with example."
+      },
+      {
+        "p": "D",
+        "m": 5,
+        "t": "Write an abstract algorithm for greedy design method."
+      },
+      {
+        "p": "E",
+        "m": 5,
+        "t": "What is Asymptotic analysis and define big Oh, big Omega and Theta notation?"
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Sort the following numbers using Quick Sort. Also, derive the time complexity of Quick Sort. 50, 31, 71, 38, 77, 81, 12, 33."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "What is Knuth Morris Pratt Method of Pattern Matching? Give Examples."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Solve the following instance of Job sequencing with deadlines problem n=7, profits (p1, p2, p3, p4, p5, p6, p7) = (3, 5, 20, 1, 8, 8, 1, 6, 30) and deadlines (d1, d2, d3, d4, d5, d6, d7) = (1, 3, 4, 3, 2, 1, 2). Schedule the jobs in such way so as to get maximum profit."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Write and explain sum of subset algorithm for n = 5, W = {2, 7, 8, 9, 15} M = 17."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Find Longest Common Subsequence for following strings\nX = acbaed\nY = abcabe"
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Write an algorithm to find the minimum and maximum value using divide and conquer and also derive its complexity."
+      }
+    ]
+  }
+]

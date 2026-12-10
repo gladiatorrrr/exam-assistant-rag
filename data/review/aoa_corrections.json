@@ -1,0 +1,12 @@
+{
+  "aoa_2024_may_Q6b": {
+    "add_like": "aoa_2024_may_Q6a",
+    "q_no": "Q6b",
+    "marks": 10,
+    "text": "Write the algorithm for 0/1 knapsack using dynamic programming. Also solve the following instance where M=21, n=4, (p1, p2, p3, p4) = (2,5,8,1), (w1,w2,w3,w4) = (10,15,6,9)",
+    "module": "M4 Dynamic Programming",
+    "topic": "0/1 Knapsack",
+    "subtopic": "0/1 knapsack using DP",
+    "type": "numerical"
+  }
+}

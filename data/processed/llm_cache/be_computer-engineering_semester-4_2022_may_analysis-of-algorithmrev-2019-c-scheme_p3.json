@@ -1,0 +1,96 @@
+[
+  {
+    "q": 1,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "9",
+        "m": null,
+        "t": "What do you mean by chromatic number?",
+        "cont": true
+      },
+      {
+        "p": "10",
+        "m": null,
+        "t": "Which string matching algorithm uses a Prefix Table?"
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "Solve any Four out of Six",
+    "total": 20,
+    "parts": [
+      {
+        "p": "A",
+        "m": 5,
+        "t": "Write and Explain binary search algorithm."
+      },
+      {
+        "p": "B",
+        "m": 5,
+        "t": "Write a short note on job sequencing with deadline."
+      },
+      {
+        "p": "C",
+        "m": 5,
+        "t": "Determine the LCS of the following sequences:\nX: {A, B, C, B, A, B, A}\nY: {B, D, C, C, A, E, B}"
+      },
+      {
+        "p": "D",
+        "m": 5,
+        "t": "Solve the sum of subsets problem for the following: n=4, m=15, w={3,5,6,7}"
+      },
+      {
+        "p": "E",
+        "m": 5,
+        "t": "Give the algorithm for the N-Queen's problem and give any two solutions to the 8 Queen's problem."
+      },
+      {
+        "p": "F",
+        "m": 5,
+        "t": "Explain and apply Naïve string matching on following strings\nString1: COMPANION\nString2: PANT"
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "Solve any Two Questions out of Three",
+    "total": 20,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Write algorithm for greedy knapsack and Obtain the solution to following knapsack problem where n=7,m=15 (p1,p2......p7) = (10,5,15,7,6,18,3), (w1,w2,......w7) = (2,3,5,7,1,4,1)."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Explain Dijkstra's Single source shortest path algorithm. Explain how it is different from Bellman Ford algorithm. Explain 15-puzzle problem using LC search technique."
+      },
+      {
+        "p": "C",
+        "m": 10,
+        "t": "Rewrite and Compare Rabin Karp and Knuth Morris Pratt Algorithms and Give the pseudo code for the KMP String Matching Algorithm."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "Solve any Two Questions out of Three",
+    "total": 20,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Write algorithm for quick sort and sort the following elements [40,11,4,72,17,2,49]"
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Write multistage graph algorithm and solve following example."
+      }
+    ]
+  }
+]

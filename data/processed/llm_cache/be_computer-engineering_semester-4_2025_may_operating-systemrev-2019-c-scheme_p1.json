@@ -1,0 +1,68 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Explain the types of Multiprocessor Systems"
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Differentiate between context switching and interrupt handling"
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "A counting semaphore S is initialized to 10. Then, 6 P operations and 4 V operations are performed on S. What is the final value of S?"
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Calculate the effective memory access time in nanoseconds if the hit ratio to a TLB is 80%, and it takes 15 nanoseconds to search the TLB, and 150 nanoseconds to access the main memory."
+      },
+      {
+        "p": "e",
+        "m": 5,
+        "t": "What is file? Explain File attributes"
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain Producer Consumer Problem with solution using Semaphore"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain one system call of each type of system calls with an example"
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Draw a Gantt Chart and Calculate average waiting time and average turnaround time for FCFS, Pre-emptive Priority, SJF Pre-emptive and Round Robin algorithm (Time Quantum=2) for the following set of processes with arrival time (in milliseconds) and CPU burst time (in milliseconds).\n| Process | Arrival Time | Burst Time | Priority |\n|---|---|---|---|\n| P1 | 3 | 2 | 1 |\n| P2 | 1 | 1 | 2 |\n| P3 | 3 | 3 | 0 |\n| P4 | 4 | 5 | 3 |\n| P5 | 5 | 4 | 4 |"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Consider the following snapshot of a system.\nAllocation\n| Processes | A | B | C |\n|---|---|---|---|\n| P0 | 0 | 1 | 0 |\n| P1 | 2 | 0 | 0 |\n| P2 | 3 | 0 | 3 |\n| P3 | 2 | 1 | 1 |\n| P4 | 0 | 0 | 2 |\nRequest\n| | A | B | C |\n|---|---|---|\n| P0 | 0 | 0 | 0 |\n| P1 | 2 | 0 | 2 |\n| P2 | 1 | 0 | 0 |\n| P3 | 0 | 0 | 2 |\n| P4 | 0 | 0 | 2 |\nAvailable\n| A | B | C |\n|---|---|---|\n| 0 | 0 | 0 |\nAnswer the following questions using the Deadlock Detection algorithm:\ni. Check if the system is in a safe state? If Yes find out safe sequence state [5]\nii. If a request from process P2 arrives for (0,0,1), can the request be granted immediately? [3]\niii. Determine the total instances of each type of resource. [2]"
+      }
+    ]
+  }
+]

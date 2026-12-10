@@ -1,0 +1,109 @@
+[
+  {
+    "q": 1,
+    "instruction": "Solve any two out of three questions.",
+    "total": 20,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "What is DDL and DML commands. Write syntax and examples for DDL and DML commands."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Discuss with suitable example Extended E-R features Specialization, Generalization and aggregation."
+      },
+      {
+        "p": "C",
+        "m": 10,
+        "t": "Explain any five relational algebra operators with suitable example."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Explain different types of users for database system and explain responsibilities of DBA."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "What is Normalization. Explain 1 NF,2 NF,3NF with suitable example."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "i) Explain ACID properties of transaction.\nii) In a Hospital Management System there are many departments and many patients. Doctors work in various departments and treat multiple patients. Patients undergo multiple tests, and each test is conducted by lab technicians under a specific department.\nConsider the above scenario and draw an E-R diagram. (Represent proper cardinalities)"
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Explain types of joins with suitable example."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Define trigger. Explain syntax of trigger with suitable example."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Discuss 2PL with its types"
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "I) Write the SQL expression for the following customer(cust_id, cname, caddress, ph_no, balance)\ni) Find the names of customers whose name starts with the letter 'A'.\nii) Add one record with the values (105, 'Rakhi', 'Malad', 9826756045, 3400).\niii) Remove the data of the customer whose name is 'Abhay' and phone number is 8890654312.\niv) Find the total number of customers.\nII) Define view. Write syntax of creation of view considering suitable example."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Explain conflict serializability with suitable example."
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "A",
+        "m": 10,
+        "t": "Write a note on Time stamp ordering protocol."
+      },
+      {
+        "p": "B",
+        "m": 10,
+        "t": "Explain deadlock handling."
+      }
+    ]
+  }
+]

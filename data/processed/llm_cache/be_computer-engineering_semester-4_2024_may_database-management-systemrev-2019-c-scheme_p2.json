@@ -1,0 +1,69 @@
+[
+  {
+    "q": 3,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "a) Modify the database so that 'John' now lives in 'Mumbai'.\nb) Find all employees who joined in the month of October.\nc) Give all employees of 'ABC Corporation' a 10% raise.\nd) Find all employees in the database who live in the same cities as the companies for which they work\ne) Find all employees who earn more than average salary of all employees of their company.",
+        "cont": true
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain following relational algebra operators with example\na) Selection operator\nb) Union operator\nc) Rename operator\nd) Cartesian product"
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain concurrency control and explain time Stamp based protocol of concurrency control."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Why there is need of normalization? Explain 1NF, 2NF, 3NF and BCNF with examples."
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Describe ACID properties with examples and explain state transition diagram of transaction."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "What is Deadlock. Explain wait-die and wound-wait methods with suitable example."
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "Attempt any two",
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain in detail with example of conflict and view serializability."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain following Integrity constraints:\na) Key Constraints.\nb) Domain Constraints (Null & Default Constraints).\nc) Referential Constraints.\nd) Check Constraints."
+      },
+      {
+        "p": "c",
+        "m": 10,
+        "t": "Write short note on Log based recovery mechanism"
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "q": 1,
+    "instruction": "Choose the correct option for following questions. All the Questions are compulsory and carry equal marks",
+    "total": 20,
+    "parts": [
+      {
+        "p": "1",
+        "m": null,
+        "t": "________ is the class of decision problems that can be solved by non-deterministic polynomial algorithms.\nOption A: NP\nOption B: P\nOption C: Hard\nOption D: Complete"
+      },
+      {
+        "p": "2",
+        "m": null,
+        "t": "Following data structure is used to implement LIFO Branch and Bound Strategy.\nOption A: Priority Queue\nOption B: array\nOption C: stack\nOption D: Linked list"
+      },
+      {
+        "p": "3",
+        "m": null,
+        "t": "For the given elements 6 4 11 17 2 14 using quick sort, what is the sequence after first phase, assuming the pivot as the first element?\nOption A: 2 4 6 17 11 24 14\nOption B: 2 4 6 11 17 14 24\nOption C: 4 2 6 17 11 24 14\nOption D: 2 4 6 11 17 24 14"
+      },
+      {
+        "p": "4",
+        "m": null,
+        "t": "Which of the following is correct for branch and bound technique?\ni. It is BFS generation of problem states\nii. It is DFS generation of problem states\niii. It is D-search.\nOption A: Only i\nOption B: Only ii\nOption C: Only ii and iii\nOption D: Only i, and iii"
+      },
+      {
+        "p": "5",
+        "m": null,
+        "t": "Consider the given graph."
+      }
+    ]
+  }
+]

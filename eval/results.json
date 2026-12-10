@@ -1,0 +1,587 @@
+{
+  "summary": {
+    "cases": 25,
+    "route_accuracy": 1.0,
+    "field_accuracy": 1.0,
+    "correctness": 0.96,
+    "count_pass": "8/9",
+    "search_pass": "10/10",
+    "explain_pass": "3/3",
+    "chat_pass": "3/3"
+  },
+  "results": [
+    {
+      "case": "Which DBMS module carries the most marks?",
+      "expected": {
+        "q": "Which DBMS module carries the most marks?",
+        "route": "count",
+        "subject": "dbms",
+        "metric": "topic_stats"
+      },
+      "got": {
+        "route": "count",
+        "subject": "dbms",
+        "metric": "topic_stats",
+        "group_by": "module",
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Give me topic-wise weightage for AOA",
+      "expected": {
+        "q": "Give me topic-wise weightage for AOA",
+        "route": "count",
+        "subject": "aoa",
+        "metric": "topic_stats"
+      },
+      "got": {
+        "route": "count",
+        "subject": "aoa",
+        "metric": "topic_stats",
+        "group_by": "topic",
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Which OS topics are asked most often?",
+      "expected": {
+        "q": "Which OS topics are asked most often?",
+        "route": "count",
+        "subject": "os",
+        "metric": "topic_stats"
+      },
+      "got": {
+        "route": "count",
+        "subject": "os",
+        "metric": "topic_stats",
+        "group_by": "topic",
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "What are the most repeated DBMS questions?",
+      "expected": {
+        "q": "What are the most repeated DBMS questions?",
+        "route": "count",
+        "subject": "dbms",
+        "metric": "most_repeated"
+      },
+      "got": {
+        "route": "count",
+        "subject": "dbms",
+        "metric": "most_repeated",
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Which AOA questions come again and again in exams?",
+      "expected": {
+        "q": "Which AOA questions come again and again in exams?",
+        "route": "count",
+        "subject": "aoa",
+        "metric": "most_repeated"
+      },
+      "got": {
+        "route": "count",
+        "subject": "aoa",
+        "metric": "most_repeated",
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Most repeated questions from module 6 of DBMS",
+      "expected": {
+        "q": "Most repeated questions from module 6 of DBMS",
+        "route": "count",
+        "subject": "dbms",
+        "metric": "most_repeated"
+      },
+      "got": {
+        "route": "count",
+        "subject": "dbms",
+        "metric": "most_repeated",
+        "group_by": null,
+        "module": "M6",
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Which exam papers do you have?",
+      "expected": {
+        "q": "Which exam papers do you have?",
+        "route": "count",
+        "metric": "year_coverage"
+      },
+      "got": {
+        "route": "count",
+        "subject": null,
+        "metric": "year_coverage",
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "How many OS papers are in your database?",
+      "expected": {
+        "q": "How many OS papers are in your database?",
+        "route": "count",
+        "subject": "os",
+        "metric": "year_coverage"
+      },
+      "got": {
+        "route": "count",
+        "subject": "os",
+        "metric": "year_coverage",
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Show me DBMS questions on normalization",
+      "expected": {
+        "q": "Show me DBMS questions on normalization",
+        "route": "search",
+        "subject": "dbms",
+        "expect_topic": "Normal Forms (1NF, 2NF, 3NF, BCNF)"
+      },
+      "got": {
+        "route": "search",
+        "subject": "dbms",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "normalization",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Find questions about deadlock in DBMS",
+      "expected": {
+        "q": "Find questions about deadlock in DBMS",
+        "route": "search",
+        "subject": "dbms",
+        "expect_topic": "Deadlock Handling"
+      },
+      "got": {
+        "route": "search",
+        "subject": "dbms",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "deadlock",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "List past questions on ER diagrams for a hospital",
+      "expected": {
+        "q": "List past questions on ER diagrams for a hospital",
+        "route": "search",
+        "subject": "dbms",
+        "expect_topic": "ER/EER Diagram Design"
+      },
+      "got": {
+        "route": "search",
+        "subject": "dbms",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "ER diagrams hospital",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "SQL query questions in DBMS papers",
+      "expected": {
+        "q": "SQL query questions in DBMS papers",
+        "route": "search",
+        "subject": "dbms",
+        "expect_topic": "SQL Queries"
+      },
+      "got": {
+        "route": "search",
+        "subject": "dbms",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "SQL query",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Show AOA questions on the knapsack problem",
+      "expected": {
+        "q": "Show AOA questions on the knapsack problem",
+        "route": "search",
+        "subject": "aoa",
+        "expect_topic": "0/1 Knapsack"
+      },
+      "got": {
+        "route": "search",
+        "subject": "aoa",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "knapsack problem",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Find KMP string matching questions",
+      "expected": {
+        "q": "Find KMP string matching questions",
+        "route": "search",
+        "subject": "aoa",
+        "expect_topic": "Knuth-Morris-Pratt (KMP)"
+      },
+      "got": {
+        "route": "search",
+        "subject": "aoa",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "KMP string matching questions",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Questions about N-Queens",
+      "expected": {
+        "q": "Questions about N-Queens",
+        "route": "search",
+        "subject": "aoa",
+        "expect_topic": "N-Queens Problem"
+      },
+      "got": {
+        "route": "search",
+        "subject": "aoa",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "N-Queens",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "OS questions on page replacement algorithms",
+      "expected": {
+        "q": "OS questions on page replacement algorithms",
+        "route": "search",
+        "subject": "os",
+        "expect_topic": "Page Replacement (FIFO, LRU, Optimal)"
+      },
+      "got": {
+        "route": "search",
+        "subject": "os",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "page replacement algorithms",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Show me questions about semaphores",
+      "expected": {
+        "q": "Show me questions about semaphores",
+        "route": "search",
+        "subject": "os",
+        "expect_topic": "Semaphores and Mutex"
+      },
+      "got": {
+        "route": "search",
+        "subject": "os",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "semaphores",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Explain ACID properties for a 5 mark answer",
+      "expected": {
+        "q": "Explain ACID properties for a 5 mark answer",
+        "route": "explain",
+        "subject": "dbms",
+        "marks": 5
+      },
+      "got": {
+        "route": "explain",
+        "subject": "dbms",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "Explain ACID properties",
+        "marks": 5
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Explain the difference between 2NF and 3NF",
+      "expected": {
+        "q": "Explain the difference between 2NF and 3NF",
+        "route": "explain",
+        "subject": "dbms"
+      },
+      "got": {
+        "route": "explain",
+        "subject": "dbms",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "Explain the difference between 2NF and 3NF",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "How does Banker's algorithm avoid deadlock? 10 marks",
+      "expected": {
+        "q": "How does Banker's algorithm avoid deadlock? 10 marks",
+        "route": "explain",
+        "subject": "os",
+        "marks": 10
+      },
+      "got": {
+        "route": "explain",
+        "subject": "os",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "How does Banker's algorithm avoid deadlock?",
+        "marks": 10
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "hi!",
+      "expected": {
+        "q": "hi!",
+        "route": "chat"
+      },
+      "got": {
+        "route": "chat",
+        "subject": null,
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "Thanks, that helped",
+      "expected": {
+        "q": "Thanks, that helped",
+        "route": "chat"
+      },
+      "got": {
+        "route": "chat",
+        "subject": null,
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "What's the weather in Mumbai today?",
+      "expected": {
+        "q": "What's the weather in Mumbai today?",
+        "route": "chat"
+      },
+      "got": {
+        "route": "chat",
+        "subject": null,
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    },
+    {
+      "case": "What are the most repeated DBMS questions? -> and for OS?",
+      "expected": {
+        "conversation": [
+          "What are the most repeated DBMS questions?",
+          "and for OS?"
+        ],
+        "route": "count",
+        "subject": "os",
+        "metric": "most_repeated"
+      },
+      "got": {
+        "route": "count",
+        "subject": "os",
+        "metric": "most_repeated",
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": null,
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": false,
+      "note": "reply doesn't mention top row 'Explain Producer Consumer'"
+    },
+    {
+      "case": "Show me DBMS questions on triggers -> now the same for views",
+      "expected": {
+        "conversation": [
+          "Show me DBMS questions on triggers",
+          "now the same for views"
+        ],
+        "route": "search",
+        "subject": "dbms",
+        "expect_topic": "SQL Queries"
+      },
+      "got": {
+        "route": "search",
+        "subject": "dbms",
+        "metric": null,
+        "group_by": null,
+        "module": null,
+        "year": null,
+        "query": "views",
+        "marks": null
+      },
+      "route_ok": true,
+      "fields_ok": true,
+      "correct": true,
+      "note": ""
+    }
+  ]
+}

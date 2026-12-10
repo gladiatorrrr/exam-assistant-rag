@@ -1,0 +1,19 @@
+[
+  {
+    "q": 6,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain the following terms in brief\ni. Starvation\nii. Thrashing\niii. Aging\niv. Convoy Effect\nv. Context Switch"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "With the help of a diagram and an example, explain how a System Call works in an OS."
+      }
+    ]
+  }
+]

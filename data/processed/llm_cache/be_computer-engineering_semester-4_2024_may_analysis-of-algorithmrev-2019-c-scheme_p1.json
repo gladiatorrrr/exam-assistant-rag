@@ -1,0 +1,109 @@
+[
+  {
+    "q": 1,
+    "instruction": "Question one is Compulsory.",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 5,
+        "t": "Explain asymptotic notations."
+      },
+      {
+        "p": "b",
+        "m": 5,
+        "t": "Explain job sequencing with deadline with an example."
+      },
+      {
+        "p": "c",
+        "m": 5,
+        "t": "Write the algorithm and derive the complexity of binary search algorithm."
+      },
+      {
+        "p": "d",
+        "m": 5,
+        "t": "Definition of P, NP, NP-Hard, NP-Complete."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "Attempt any 3 questions out of the remaining.",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain 15-puzzle problem using branch and bound strategy."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Give the pseudo code for the KMP String Matching Algorithm. Use KMP algorithm to find pattern=\"ababab\" in text=\"badababababa\". Show the prefix table and the valid shifts."
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write algorithm for quick sort. Derive its time complexity."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Write Kruskal's algorithm for finding a minimum spanning tree. Explain its working with an example. Also compute the time complexity for the same."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write algorithm for greedy knapsack and obtain the solution to following fractional greedy knapsack problem where n=5, m=100, (p1, p2.....p5) = (10,20,30,40,50) and (w1, w2,.....,w5) = (20,30,66,40,60)"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Find Longest Common Subsequence for the following string X=xyzzytx and Y=ytzxyx"
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Find minimum cost path from 1 to 9 for following multistage graph using dynamic programming [Diagram: Multistage graph with nodes 1 to 9. Edges: 1-2(5), 1-3(4), 1-4(7), 2-5(6), 2-6(3), 3-5(2), 3-6(8), 4-7(1), 4-8(5), 5-7(4), 5-8(6), 6-7(3), 6-8(2), 7-9(7), 8-9(3)]"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain 8-Queen problem using backtracking."
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write the algorithm for insertion sort. Also sort the following numbers using same algorithm 11,7,17,3,9,29,85,9 and show output after every pass."
+      }
+    ]
+  }
+]

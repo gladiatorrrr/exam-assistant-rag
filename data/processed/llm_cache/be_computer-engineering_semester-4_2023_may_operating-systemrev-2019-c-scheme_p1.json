@@ -1,0 +1,119 @@
+[
+  {
+    "q": 1,
+    "instruction": "Attempt any FOUR",
+    "total": 20,
+    "parts": [
+      {
+        "p": "a",
+        "m": null,
+        "t": "Differentiate between monolithic and microkernel."
+      },
+      {
+        "p": "b",
+        "m": null,
+        "t": "What is the critical section problem? Mention three conditions that must be satisfied by its solution."
+      },
+      {
+        "p": "c",
+        "m": null,
+        "t": "Explain different types of thread in Operating System."
+      },
+      {
+        "p": "d",
+        "m": null,
+        "t": "Explain external fragmentation with example."
+      },
+      {
+        "p": "e",
+        "m": null,
+        "t": "Give different file access methods."
+      }
+    ]
+  },
+  {
+    "q": 2,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "What are system calls? Explain different types of system calls with example."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain Deadlock and how to prevent it?"
+      }
+    ]
+  },
+  {
+    "q": 3,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Consider the following set of processes.\n| Process | Burst Time | Arrival Time |\n|---|---|---|\n| P1 | 10 | 0 |\n| P2 | 5 | 1 |\n| P3 | 2 | 2 |\n1. Draw Gantt chart for FCFS, SJF(Preemptive) and Round Robin (Quantum=2).\n2. Also calculate average waiting time and turnaround time for above scheduling algorithms."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain how producer consumer problem can be solved using semaphore."
+      }
+    ]
+  },
+  {
+    "q": 4,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain the role of PCB."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Consider the following page reference string: 4,3,2,1,4,3,5,4,3,2,1,5. Assume frame size=3 How many page faults would occur for FIFO, Optimal and LRU algorithm?"
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "How can Resource Allocation Graph be used to detect deadlock in the system?"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain the concept of segmentation with an example."
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Write a short note on file directory structure."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Suppose that a disk drive has 200 Cylinders, numbered 0 to 199. Queue = 98, 183, 41, 122, 14, 124, 65, 67. The drive is currently serving a request at cylinder 54 and the previous request was at cylinder 20.Find total number of head movements needed to satisfy the requests for the FCFS, SSTF and SCAN disk scheduling algorithm?"
+      }
+    ]
+  }
+]

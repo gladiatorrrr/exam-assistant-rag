@@ -1,0 +1,53 @@
+[
+  {
+    "q": 4,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Give an algorithm to solve the All-pairs shortest path problem using dynamic programming. What is its time complexity? Find the All-pairs shortest path for all the vertices for the following graph.\n[Diagram: Directed graph with nodes A, B, C, D, E. Edges: A->B (weight 2), A->D (weight 2), C->E (weight 1)]"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Explain the KMP algorithm for string matching with a suitable example. What is the advantage of the KMP algorithm over other string-matching algorithms?"
+      }
+    ]
+  },
+  {
+    "q": 5,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "Explain asymptotic notations in detail."
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Give an algorithm to find Longest Common Subsequence between two sequences using Dynamic Programming. Also, find the LCS for the following strings: X = “AMERICA”\nY = “ARMENIA”"
+      }
+    ]
+  },
+  {
+    "q": 6,
+    "instruction": "",
+    "total": null,
+    "parts": [
+      {
+        "p": "a",
+        "m": 10,
+        "t": "What is assembly line scheduling? Explain its solution using dynamic programming"
+      },
+      {
+        "p": "b",
+        "m": 10,
+        "t": "Write detailed notes on P, NP, NP-Hard and NP-Complete class of problems."
+      }
+    ]
+  }
+]
