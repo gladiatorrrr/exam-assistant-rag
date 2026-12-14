@@ -89,6 +89,9 @@ PHASE 7 — Finish
   → No DBMS paper gives clean text as-is. Splitting approach still to decide.
 - [x] Steps 3-20 — built in one go at my request; walkthrough in `EXPLAINED.md`.
   Splitting = vision LLM page by page. DB = Docker on port 5433. Embeddings = fastembed (local).
+- [x] Phase 8 (Dec 2026, at my request): retrieval pipeline `src/retrieval.py` (filters → hybrid
+  → cross-encoder rerank → cut-offs), measured with `src/eval_retrieval.py`; Streamlit replaced by
+  FastAPI (`src/api.py`) + React/TypeScript (`frontend/`); Dockerfile + app service in compose.
 - [ ] I still need to: read EXPLAINED.md, check `data/syllabus/*.json` against the official
   syllabus, review `data/processed/*_review.csv` and `data/review/*_duplicate_pairs.json`,
   and write the first git commit myself.

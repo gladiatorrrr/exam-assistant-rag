@@ -8,8 +8,10 @@
 - router : the LLM reads the conversation and returns a JSON "Route" (which kind of
            question + its parameters). It does NOT answer; it only decides.
 - count  : SQL tools (topic_stats / most_repeated / year_coverage). Exact numbers.
-- search : hybrid_search (vector + full-text) over the questions.
-- explain: generates a mark-sized answer, grounded in similar past questions.
+- search : the retrieval pipeline (retrieval.py): metadata filters -> hybrid search
+           (vector + full-text) -> cross-encoder rerank.
+- explain: generates a mark-sized answer, grounded in similar past questions
+           (found with the same pipeline).
 - respond: the LLM turns tool results into a readable reply, using ONLY that data.
 - memory : an InMemorySaver checkpointer stores each conversation (thread_id), so a
            follow-up like "and for OS?" is routed with the earlier turns in view.
@@ -30,7 +32,8 @@ from pydantic import BaseModel
 
 import llm  # also loads .env (GROQ_API_KEY)
 from answer import generate_answer
-from tools import hybrid_search, most_repeated, search_questions, topic_stats, year_coverage
+from retrieval import Filters, parse_query, retrieve
+from tools import most_repeated, topic_stats, year_coverage
 
 
 class Route(BaseModel):
@@ -127,15 +130,21 @@ def count(state: AgentState) -> dict:
 
 def search(state: AgentState) -> dict:
     r = state["route"]
-    rows = hybrid_search(r["query"] or last_user_text(state), subject=r["subject"],
-                         module=r["module"], year=r["year"], k=8)
-    return {"result": {"tool": "hybrid_search", "rows": rows}}
+    # Filters the user TYPED ("10 mark numericals", "december 2023") come from the
+    # rule-based parser; the router's fields (subject inferred from the concept,
+    # or carried over from earlier turns) are added on top.
+    _, typed = parse_query(last_user_text(state))
+    filters = typed.merged_with(Filters(subject=r["subject"], year=r["year"], module=r["module"]))
+    out = retrieve(r["query"] or last_user_text(state), filters, k=8)
+    return {"result": {"tool": "retrieval (filters + hybrid + rerank)",
+                       "filters": out["filters"], "rows": out["results"]}}
 
 
 def explain(state: AgentState) -> dict:
     r = state["route"]
     question = r["query"] or last_user_text(state)
-    similar = search_questions(question, subject=r["subject"], k=3, min_similarity=0.6)
+    similar = retrieve(question, Filters(subject=r["subject"]), k=3, auto_filters=False,
+                       min_score=0.3)["results"]  # stricter: only clearly similar questions
     subject = r["subject"] or (similar[0]["subject"] if similar else "exam")
     marks = r["marks"] or (int(similar[0]["marks"]) if similar else 10)
     topic = similar[0]["topic"] if similar else None
@@ -186,8 +195,14 @@ def build_graph():
 graph = build_graph()
 
 
+def ask_full(question, thread_id="default"):
+    """Send one message in a conversation. Returns (reply_text, route_dict, tool_result)."""
+    out = graph.invoke({"messages": [HumanMessage(question)], "result": None},
+                       config={"configurable": {"thread_id": thread_id}})
+    return out["messages"][-1].content, out["route"], out.get("result")
+
+
 def ask(question, thread_id="default"):
     """Send one message in a conversation. Returns (reply_text, route_dict)."""
-    out = graph.invoke({"messages": [HumanMessage(question)]},
-                       config={"configurable": {"thread_id": thread_id}})
-    return out["messages"][-1].content, out["route"]
+    reply, route, _ = ask_full(question, thread_id)
+    return reply, route

@@ -9,6 +9,9 @@ from psycopg.rows import dict_row
 from llm import PROJECT_ROOT  # importing llm also loads .env
 
 SCHEMA_FILE = PROJECT_ROOT / "sql" / "schema.sql"
+# Where fastembed keeps downloaded models. Its default is /tmp, which is wiped on
+# reboot (= 1.5 GB re-download). Docker sets its own path via the same variable.
+os.environ.setdefault("FASTEMBED_CACHE_PATH", str(PROJECT_ROOT / ".cache" / "fastembed"))
 EMBEDDING_MODEL = "BAAI/bge-small-en-v1.5"  # small, good, 384 dimensions, runs on CPU
 
 

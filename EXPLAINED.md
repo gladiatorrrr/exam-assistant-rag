@@ -108,7 +108,56 @@ serializability" score high but are different questions.*
 - `tests/`: check our *code* (same result every time). `src/eval.py`: measures the *agent* (LLMs vary).
 - First run 20/25. After fixing three agent bugs and two faulty test cases: 24/25.
   Because the fixes used these same 25 queries, this score is optimistic; new queries would be fairer.
-- `src/app.py`: Streamlit re-runs the whole file on each click, so chat is kept in `st.session_state`.
+- The Streamlit UI from this phase was later replaced by React + FastAPI (Phase 8).
+
+## Phase 8: Better retrieval, and a real web app
+
+### `src/retrieval.py`: filters → hybrid → rerank → cut-offs
+- **`parse_query`** reads filters the user *typed* ("2024", "december", "10 marks", "numericals",
+  "module 3", "DBMS") with regexes, removes them from the search text, and leaves filler words out.
+  Subject words stay in the text: removing "database" from "responsibilities of the database
+  administrator" broke that search (found by the eval).
+- **`where_clause`** turns filters into SQL with `%(name)s` parameters. Filters run *inside* both
+  searches, before ranking.
+- **`hybrid_candidates`**: one SQL query with two CTEs (vector top 20, full-text top 20), joined
+  with `FULL OUTER JOIN` so a question found by only one list is kept. RRF score = Σ 1/(60 + rank).
+  Full-text swaps `&` for `|` in the tsquery: with AND, "deadlock wait die" needs all three words.
+- **`rerank`**: a **bi-encoder** (our embeddings) encodes query and question *separately*, so
+  vectors can be precomputed: fast but rough. A **cross-encoder** reads them *together* (attention
+  across both): accurate but must run per pair at query time. So we shortlist with the fast one and
+  rerank ~20–40 with the slow one. Output logit → sigmoid → 0..1.
+- **`expand`** (glossary): papers say "2PL", students say "two phase locking"; the small model can't
+  link them. We append the long form on both sides. The eval found this.
+- **Two cut-offs**: best score < 0.01 → "nothing found" (unasked topics scored ≤ 0.0006, real
+  ones ≥ 0.3). Other rows < 0.0005 → dropped. One strict per-row cut-off lost relevant rows.
+
+### `src/eval_retrieval.py`
+- Hit@1, Recall@5, MRR, Precision@10, and "unasked → empty", for each stage separately, so each
+  stage's gain is measured, not assumed. It also compares 3 rerankers and sweeps thresholds.
+- The bigger model (bge-reranker-base, 1 GB) was *worse* here and 20× slower: measure, don't assume.
+
+### `src/api.py`: FastAPI
+- The browser can't run Python and must not see secrets, so React sends JSON over HTTP.
+- Pydantic request models (`SearchRequest`, ...) validate input: bad input gets a 422 before our code
+  runs. Free docs at `/docs`.
+- `lifespan` loads the models at startup, so the first user doesn't wait. Plain `def` endpoints run
+  in a thread pool because our DB/model code blocks.
+- In production it serves `frontend/dist` too: one server, one origin, no CORS.
+
+### `frontend/`: React + TypeScript (Vite)
+- **Components** are functions returning JSX; **state** (`useState`) re-renders when it changes;
+  **effects** (`useEffect`) fetch data when inputs change (Insights reloads when subject changes).
+- `api.ts` is the only file that calls `fetch`; its TypeScript types mirror the API's JSON, so a
+  typo like `q.rerankScore` is a build error, not a blank screen.
+- In development Vite proxies `/api` to port 8000 (`vite.config.ts`).
+- Chat keeps only the `thread_id`; the conversation memory lives in the LangGraph checkpointer.
+
+### `Dockerfile` + `docker-compose.yml`
+- **Multi-stage build**: a Node image builds the React app; only `dist/` is copied into the Python
+  image. Models are downloaded at build time; the app runs as a non-root user; a healthcheck calls
+  `/api/health`.
+- Inside Compose, the app reaches the database at `db:5432` (service name, internal port), not
+  `localhost:5433`. Secrets come from `.env` at run time, never baked into the image.
 
 ---
 
@@ -124,6 +173,8 @@ serializability" score high but are different questions.*
 - Syllabus lists are drafts. Most transcriptions and tags have not been checked by a person.
 - Diagram descriptions are unreliable. Generated answers are not checked against a textbook.
 - The LLM is inconsistent on duplicates, so some repeats are under-counted.
+- Retrieval labels and thresholds were tuned on the same 44 queries; the glossary is hand-written.
+- Chat memory lives in one server process and is lost on restart. There are no accounts or rate limits.
 
 ---
 
@@ -148,4 +199,8 @@ meaning into numbers • foreign keys link repeats without deleting occurrences
 randomness repeatable • not everything needs an LLM
 
 **Phase 7:** tests check code, evals measure behaviour • check whether the test is wrong too • tuning on the
-eval set inflates the score • Streamlit re-runs top to bottom • document weaknesses
+eval set inflates the score • document weaknesses
+
+**Phase 8:** filter inside the query, before ranking • bi-encoder shortlists, cross-encoder reranks •
+measure each stage separately • one threshold can't decide both "anything?" and "which ones?" •
+an API keeps secrets on the server • multi-stage Docker builds keep images small

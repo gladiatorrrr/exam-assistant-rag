@@ -1,5 +1,7 @@
-# Postgres + pgvector for the MU exam assistant.
-# Start:  docker compose up -d      Stop:  docker compose down
+# The MU exam assistant: Postgres + pgvector, and the app (API + React UI).
+# Only the database (development):  docker compose up -d db
+# Everything (like production):     docker compose up -d --build   -> http://localhost:8000
+# Stop:                             docker compose down
 # Values like ${POSTGRES_USER} are read from the .env file in this folder.
 services:
   db:
@@ -17,6 +19,21 @@ services:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
       interval: 5s
       retries: 10
+    restart: unless-stopped
+
+  app:
+    build: .
+    container_name: mu-rag-app
+    env_file: .env                         # GROQ_API_KEY etc. (never baked into the image)
+    environment:
+      # Inside Docker's network the database is reached by its service name "db" on
+      # its INTERNAL port 5432, not localhost:5433 like from your laptop.
+      DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy         # wait until Postgres accepts connections
     restart: unless-stopped
 
 volumes:

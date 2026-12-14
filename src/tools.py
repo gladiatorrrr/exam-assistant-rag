@@ -1,5 +1,9 @@
 """Phase 3: the assistant's tools, as plain Python functions (no LLM inside).
 
+NOTE: search now goes through src/retrieval.py (filters -> hybrid -> rerank). The two
+search functions below are the original Phase 3 versions, kept as the BASELINE that
+src/eval_retrieval.py compares against.
+
 Each tool answers one KIND of question:
   search_questions  - "find questions about X"       -> semantic (vector) search
   hybrid_search     - same, but also matches exact words (e.g. "2PL", "BCNF")
